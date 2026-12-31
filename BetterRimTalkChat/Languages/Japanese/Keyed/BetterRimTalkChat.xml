@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BRTC_SettingsCategory>Better RimTalk Chat</BRTC_SettingsCategory>
+  <BRTC_Title>RimTalk</BRTC_Title>
+  <BRTC_SettingsTip>設定</BRTC_SettingsTip>
+  <BRTC_VNOnTip>ビジュアルノベル会話ウィンドウ: オン。クリックでオフ。</BRTC_VNOnTip>
+  <BRTC_VNOffTip>ビジュアルノベル会話ウィンドウ: オフ。クリックでオン。</BRTC_VNOffTip>
+  <BRTC_FilterAll>全員</BRTC_FilterAll>
+  <BRTC_FilterTo>{0}の会話だけを表示</BRTC_FilterTo>
+  <BRTC_Search>検索...</BRTC_Search>
+  <BRTC_Empty>まだ会話がありません。\n入植者がRimTalkで話すと、ここに表示されます。</BRTC_Empty>
+  <BRTC_NoMatch>条件に合う会話がありません。</BRTC_NoMatch>
+  <BRTC_NoRimTalk>RimTalkが読み込まれていない(または対応していないバージョンの)ため、表示するものがありません。</BRTC_NoRimTalk>
+  <BRTC_NewMessages>新着 {0}件 ▼</BRTC_NewMessages>
+  <BRTC_Hour>{0}時</BRTC_Hour>
+  <BRTC_To>{0} → {1}</BRTC_To>
+  <BRTC_ToShort>→ {0}</BRTC_ToShort>
+  <BRTC_AvatarTip>{0}\nクリック: そのポーンへ移動\n右クリック: 肖像画など</BRTC_AvatarTip>
+  <BRTC_JumpTo>{0}へ移動</BRTC_JumpTo>
+  <BRTC_SetPortrait>カスタム肖像画を設定...</BRTC_SetPortrait>
+  <BRTC_ResetPortrait>標準の肖像画に戻す</BRTC_ResetPortrait>
+  <BRTC_CopyLine>セリフをコピー</BRTC_CopyLine>
+  <BRTC_CopyWithName>名前付きでコピー</BRTC_CopyWithName>
+  <BRTC_Copied>クリップボードにコピーしました。</BRTC_Copied>
+  <BRTC_ReplayVN>ビジュアルノベル会話ウィンドウでもう一度見る</BRTC_ReplayVN>
+  <BRTC_OpenChat>チャットを開く</BRTC_OpenChat>
+  <BRTC_VNSkipAll>すべてスキップ ({0})</BRTC_VNSkipAll>
+  <BRTC_VNTurnOff>ビジュアルノベル会話ウィンドウをオフにする</BRTC_VNTurnOff>
+  <BRTC_PreviewLine>ビジュアルノベル会話ウィンドウでは、セリフがこのように表示されます。クリックで送り、右クリックでメニューが開きます。</BRTC_PreviewLine>
+  <BRTC_Font_Tiny>小</BRTC_Font_Tiny>
+  <BRTC_Font_Small>中</BRTC_Font_Small>
+  <BRTC_Font_Medium>大</BRTC_Font_Medium>
+  <BRTC_TalkType_Urgent>緊急</BRTC_TalkType_Urgent>
+  <BRTC_TalkType_Hediff>健康</BRTC_TalkType_Hediff>
+  <BRTC_TalkType_LevelUp>レベルアップ</BRTC_TalkType_LevelUp>
+  <BRTC_TalkType_Chitchat>雑談</BRTC_TalkType_Chitchat>
+  <BRTC_TalkType_Interaction>交流</BRTC_TalkType_Interaction>
+  <BRTC_TalkType_Event>出来事</BRTC_TalkType_Event>
+  <BRTC_TalkType_QuestOffer>クエスト</BRTC_TalkType_QuestOffer>
+  <BRTC_TalkType_QuestEnd>クエスト終了</BRTC_TalkType_QuestEnd>
+  <BRTC_TalkType_Thought>思考</BRTC_TalkType_Thought>
+  <BRTC_TalkType_User>プレイヤー</BRTC_TalkType_User>
+  <BRTC_TalkType_Announcement>アナウンス</BRTC_TalkType_Announcement>
+  <BRTC_TalkType_Sleep>寝言</BRTC_TalkType_Sleep>
+  <BRTC_TalkType_Other>その他</BRTC_TalkType_Other>
+  <BRTC_PickerTitle>{0}の肖像画</BRTC_PickerTitle>
+  <BRTC_PickerHelp>PNGまたはJPG画像を次のフォルダに入れてから:\n{0}\n下から選んでください。正方形の画像はアイコンに向いていて、縦長の画像(立っているキャラクター)はビジュアルノベル会話ウィンドウで立ち絵として表示されます。</BRTC_PickerHelp>
+  <BRTC_PickerCurrent>現在: {0}</BRTC_PickerCurrent>
+  <BRTC_PickerCurrentDefault>現在: ポーン自身の肖像画</BRTC_PickerCurrentDefault>
+  <BRTC_OpenFolder>肖像画フォルダを開く</BRTC_OpenFolder>
+  <BRTC_Refresh>再読み込み</BRTC_Refresh>
+  <BRTC_UseDefault>標準の肖像画を使う</BRTC_UseDefault>
+  <BRTC_EverySave>すべてのセーブでこの名前に使う</BRTC_EverySave>
+  <BRTC_PathHint>...またはPC内の画像のフルパスを貼り付け</BRTC_PathHint>
+  <BRTC_UsePath>このファイルを使う</BRTC_UsePath>
+  <BRTC_NoImages>肖像画フォルダにまだ画像がありません。\n「肖像画フォルダを開く」でPNG/JPGファイルを入れてから「再読み込み」を押してください。</BRTC_NoImages>
+  <BRTC_BadImage>{0} から画像を読み込めませんでした</BRTC_BadImage>
+  <BRTC_FolderOpenFailed>フォルダを開けませんでした。場所: {0}</BRTC_FolderOpenFailed>
+  <BRTC_SectionWindow>チャットウィンドウ</BRTC_SectionWindow>
+  <BRTC_ToggleWindow>チャットウィンドウを開く / 閉じる</BRTC_ToggleWindow>
+  <BRTC_OpenOnLoad>ゲーム開始時・ロード時にチャットウィンドウを開く</BRTC_OpenOnLoad>
+  <BRTC_MaxMessages>履歴に残すセリフ数: {0}</BRTC_MaxMessages>
+  <BRTC_FontSize>文字サイズ</BRTC_FontSize>
+  <BRTC_BgOpacity>背景の不透明度: {0}</BRTC_BgOpacity>
+  <BRTC_Group>同じ話者の連続したセリフをまとめて表示</BRTC_Group>
+  <BRTC_Timestamps>時刻を表示</BRTC_Timestamps>
+  <BRTC_Recipient>話し相手を表示</BRTC_Recipient>
+  <BRTC_TalkType>会話の種類を表示 (出来事、思考、雑談...)</BRTC_TalkType>
+  <BRTC_PlayerRight>自分のメッセージを右側に表示</BRTC_PlayerRight>
+  <BRTC_RoundAvatars>丸いアイコン</BRTC_RoundAvatars>
+  <BRTC_AvatarZoom>ポーン肖像画の拡大: {0}</BRTC_AvatarZoom>
+  <BRTC_CropY>カスタム画像の切り抜き位置: {0}</BRTC_CropY>
+  <BRTC_CropYTip>縦長のカスタム画像のどの部分を正方形のアイコンにするか。0% = 一番上、100% = 一番下。</BRTC_CropYTip>
+  <BRTC_ResetWindowPos>ウィンドウの位置をリセット</BRTC_ResetWindowPos>
+  <BRTC_ClearHistory>このセーブの会話履歴を消去 ({0}行)</BRTC_ClearHistory>
+  <BRTC_ClearConfirm>このセーブの会話履歴をすべて削除しますか? 元に戻せません。</BRTC_ClearConfirm>
+  <BRTC_SectionVN>ビジュアルノベル会話ウィンドウ</BRTC_SectionVN>
+  <BRTC_VNEnabled>新しいセリフをビジュアルノベル会話ウィンドウで表示</BRTC_VNEnabled>
+  <BRTC_VNMode>表示するタイミング</BRTC_VNMode>
+  <BRTC_VNMode_Always>常に</BRTC_VNMode_Always>
+  <BRTC_VNMode_WhenChatClosed>チャットウィンドウを閉じているときだけ</BRTC_VNMode_WhenChatClosed>
+  <BRTC_VNSpeed>文字送りの速さ (1秒あたりの文字数): {0}</BRTC_VNSpeed>
+  <BRTC_Instant>瞬時</BRTC_Instant>
+  <BRTC_VNHold>セリフを表示しておく秒数: {0}</BRTC_VNHold>
+  <BRTC_VNHoldTip>表示し終わったセリフが次のセリフに進むまで(待っているセリフがなければウィンドウが閉じるまで)の時間です。長いセリフは少し長く残り(1文字につき +0.025秒)、待っているセリフが3つ以上あると速く進みます。</BRTC_VNHoldTip>
+  <BRTC_VNIgnoreClicks>ビジュアルノベル会話ウィンドウのクリックを無視</BRTC_VNIgnoreClicks>
+  <BRTC_VNIgnoreClicksTip>オン: ウィンドウは表示だけになります。クリックはその下(マップやボタン)にそのまま届くので、うっかりセリフが進むことはなく、マウスを乗せてもセリフは止まりません。セリフは時間がたつと自動で進み、チャットウィンドウで読み返せます。</BRTC_VNIgnoreClicksTip>
+  <BRTC_VNWidth>ウィンドウの幅: {0}</BRTC_VNWidth>
+  <BRTC_VNHeight>ウィンドウの高さ: {0}</BRTC_VNHeight>
+  <BRTC_VNYOffset>ウィンドウを上げる量: {0}</BRTC_VNYOffset>
+  <BRTC_VNOpacity>ウィンドウの不透明度: {0}</BRTC_VNOpacity>
+  <BRTC_VNFont>文字サイズ</BRTC_VNFont>
+  <BRTC_VNSprite>カスタム画像を立ち絵として表示</BRTC_VNSprite>
+  <BRTC_VNSpriteTip>オン: カスタム画像を切り抜かずに、ビジュアルノベルのキャラクターのようにウィンドウの前に立たせて描きます。オフ: ウィンドウ内の正方形の肖像画に切り抜きます。</BRTC_VNSpriteTip>
+  <BRTC_VNSpriteHeight>立ち絵の高さ: {0}</BRTC_VNSpriteHeight>
+  <BRTC_VNPreview>プレビュー</BRTC_VNPreview>
+  <BRTC_SectionPortraits>肖像画</BRTC_SectionPortraits>
+  <BRTC_PortraitsHelp>画像を選ばない限り、ポーン自身の肖像画を使います。チャットウィンドウで肖像画を右クリックし、「カスタム肖像画を設定」を選んでください。画像の読み込み先:\n{0}</BRTC_PortraitsHelp>
+  <BRTC_ReloadImages>画像をディスクから再読み込み</BRTC_ReloadImages>
+  <BRTC_PlayerPortrait>自分の肖像画 (RimTalkのプレイヤー)</BRTC_PlayerPortrait>
+  <BRTC_None>なし</BRTC_None>
+  <BRTC_GlobalPortraits>すべてのセーブで使う肖像画 (名前で判定):</BRTC_GlobalPortraits>
+  <BRTC_Remove>削除</BRTC_Remove>
+  <BRTC_NoOneToTalk>話せる相手がいません</BRTC_NoOneToTalk>
+  <BRTC_RecipientTip>話しかける相手です。クリックで別の人を選べます。</BRTC_RecipientTip>
+  <BRTC_ModeTalk>話す</BRTC_ModeTalk>
+  <BRTC_ModeSay>言わせる</BRTC_ModeSay>
+  <BRTC_ModeTalkTip>話す: あなたが{0}に話しかけ、{0}が返事をします。\nクリックで「言わせる」に切り替え。</BRTC_ModeTalkTip>
+  <BRTC_ModeSayTip>言わせる: {0}が周りの人に向かってこのセリフを声に出して言います。\nクリックで「話す」に切り替え。</BRTC_ModeSayTip>
+  <BRTC_InputHint>{0}にメッセージ...</BRTC_InputHint>
+  <BRTC_InputHintSay>{0}に何を言わせますか?</BRTC_InputHintSay>
+  <BRTC_InputAIOff>RimTalkがオフなので、誰も返事をしません</BRTC_InputAIOff>
+  <BRTC_SendTip>送信 (Enter)</BRTC_SendTip>
+  <BRTC_SendFailed>RimTalkでメッセージを送れませんでした。</BRTC_SendFailed>
+  <BRTC_Typing>{0}が入力中</BRTC_Typing>
+  <BRTC_LauncherOpen>チャットを開く\nドラッグで移動、右クリックでメニュー。</BRTC_LauncherOpen>
+  <BRTC_LauncherClose>チャットを閉じる\nドラッグで移動、右クリックでメニュー。</BRTC_LauncherClose>
+  <BRTC_LauncherHide>このボタンを隠す</BRTC_LauncherHide>
+  <BRTC_LauncherHidden>チャットボタンを隠しました。MOD設定で元に戻すか、下部バーの「チャット」を使ってください。</BRTC_LauncherHidden>
+  <BRTC_ShowLauncher>マップ上にチャットボタンを表示</BRTC_ShowLauncher>
+  <BRTC_ShowLauncherTip>チャットウィンドウを開閉する丸いボタンがマップ上に浮かび、新しいセリフの数を表示します。好きな場所へドラッグできます。</BRTC_ShowLauncherTip>
+  <BRTC_ShowMainButton>下部バーに「チャット」を表示</BRTC_ShowMainButton>
+  <BRTC_ResetLauncherPos>チャットボタンの位置をリセット</BRTC_ResetLauncherPos>
+  <BRTC_ColorBubbles>吹き出しをポーンの色で塗る</BRTC_ColorBubbles>
+  <BRTC_ColorBubblesTip>ポーンの色は好きな色です(Ideologyで付きます)。好きな色がないポーンには、使われている色となるべく重ならない色をこのセーブで選びます。</BRTC_ColorBubblesTip>
+  <BRTC_PortraitsTitle>チャットの肖像画</BRTC_PortraitsTitle>
+  <BRTC_PortraitsTip>チャットの肖像画: まだ話していないポーンも含め、誰の肖像画でも設定できます</BRTC_PortraitsTip>
+  <BRTC_PortraitsIntro>コロニーの全員と、RimTalkで話せる人・話したことのある人が並びます。「変更」で画像を選び、「その他」にほかの機能があります。行を右クリックしても同じメニューが開きます。</BRTC_PortraitsIntro>
+  <BRTC_PortraitDefault>ポーン自身の肖像画</BRTC_PortraitDefault>
+  <BRTC_PortraitNone>画像なし (名前の頭文字)</BRTC_PortraitNone>
+  <BRTC_PortraitEverySave>(すべてのセーブ)</BRTC_PortraitEverySave>
+  <BRTC_KindPlayer>あなた (RimTalkのプレイヤー)</BRTC_KindPlayer>
+  <BRTC_KindDead>死亡</BRTC_KindDead>
+  <BRTC_KindSlave>奴隷</BRTC_KindSlave>
+  <BRTC_KindPrisoner>囚人</BRTC_KindPrisoner>
+  <BRTC_Change>変更...</BRTC_Change>
+  <BRTC_Default>標準</BRTC_Default>
+  <BRTC_More>その他</BRTC_More>
+  <BRTC_WaitPaused>一時停止中: ゲームが進むと{0}が返事をします。</BRTC_WaitPaused>
+  <BRTC_WaitSpeed>速すぎます: この速度ではRimTalkがオフになるため、{0}はまだ返事ができません。</BRTC_WaitSpeed>
+  <BRTC_Resume>再開</BRTC_Resume>
+  <BRTC_ResumeOnSend>メッセージを送ったらゲームを再開する</BRTC_ResumeOnSend>
+  <BRTC_ResumeOnSendTip>RimTalkはゲームが進んでいるとき(かつ「この速度でAIを止める」設定より遅いとき)にだけ返事を書きます。オンにすると、送信時に一時停止を解除するか通常速度に戻して、返事が届くようにします。</BRTC_ResumeOnSendTip>
+  <BRTC_ShowInputBar>メッセージ入力欄を表示(ポーンに話しかける)</BRTC_ShowInputBar>
+  <BRTC_ShowInputBarTip>オフにすると、チャットウィンドウには会話だけが表示され、下のメッセージ入力欄がなくなります。</BRTC_ShowInputBarTip>
+  <BRTC_UseExpressive>Rim AI Expressive Portraits の肖像画を使う</BRTC_UseExpressive>
+  <BRTC_UseExpressiveTip>そのMODがポーンの肖像画を作っていれば、チャットとビジュアルノベル会話ウィンドウに今の表情のまま表示します。ここで選んだ画像があれば、そちらが優先です。</BRTC_UseExpressiveTip>
+  <BRTC_UseAiVinci>Rim AiVinci の肖像画を使う</BRTC_UseAiVinci>
+  <BRTC_UseAiVinciTip>Rim AiVinci にポーンの肖像画があれば、そのMODが情報パネルの上に表示する肖像画(喜び・負傷などの状態別の絵を含む)を、チャットとビジュアルノベル会話ウィンドウにも表示します。ここで選んだ画像と Rim AI Expressive Portraits が優先されます。</BRTC_UseAiVinciTip>
+  <BRTC_UseBottomLeft>Bottom Left Portrait の絵を使う</BRTC_UseBottomLeft>
+  <BRTC_UseBottomLeftTip>Bottom Left Portrait にポーン(またはその勢力)の絵があれば、そのMODが画面左下に表示する絵をチャットとビジュアルノベル会話ウィンドウにも表示します。このMODで選んだ絵、Rim AI Expressive Portraits、Rim AiVinci が優先されます。</BRTC_UseBottomLeftTip>
+  <BRTC_PortraitFrom>{0} から</BRTC_PortraitFrom>
+  <BRTC_SectionGame>チャットに表示するゲームのメッセージ</BRTC_SectionGame>
+  <BRTC_GameLetters>手紙を表示 (襲撃、クエスト、出産...)</BRTC_GameLetters>
+  <BRTC_GameLettersTip>画面右側に届く手紙が、本文付きでチャットにも表示されます。クリックすると関係する場所へ移動します。</BRTC_GameLettersTip>
+  <BRTC_GameNotices>左上の短い通知を表示</BRTC_GameNotices>
+  <BRTC_GameNoticesTip>「研究完了」「誰かが負傷」などの通知です。クリックへの返事(「ここには建てられません」など)は含みません。</BRTC_GameNoticesTip>
+  <BRTC_OpenLetter>手紙を開く</BRTC_OpenLetter>
+  <BRTC_JumpThere>その場所へ移動</BRTC_JumpThere>
+  <BRTC_GameRowJump>クリック: その場所へ移動\n右クリック: その他</BRTC_GameRowJump>
+  <BRTC_GameRowOpen>クリック: 手紙を開く\n右クリック: その他</BRTC_GameRowOpen>
+  <BRTC_GameRowPlain>右クリック: コピー</BRTC_GameRowPlain>
+  <BRTC_SectionApp>デスクトップアプリ</BRTC_SectionApp>
+  <BRTC_AppServer>このPCのプログラムの接続を許可</BRTC_AppServer>
+  <BRTC_AppServerTip>このPCからだけ接続できる小さなサーバー(127.0.0.1)をオンにします。デスクトップアプリ Colony Messenger が、ゲームの外で会話とゲームのメッセージを表示し、入植者に話しかけるために使います。プログラムには Config/BetterRimTalkChat/app.json にあるキーが必要です。オフなら何も開きません。</BRTC_AppServerTip>
+  <BRTC_AppFailed>開始できませんでした: {0}</BRTC_AppFailed>
+  <BRTC_AppConnected>接続中 (ポート {0})。</BRTC_AppConnected>
+  <BRTC_AppWaiting>オン、プログラムを待っています (ポート {0})。</BRTC_AppWaiting>
+  <BRTC_RunInBackground>RimWorldが前面になくても動かし続ける</BRTC_RunInBackground>
+  <BRTC_RunInBackgroundTip>ゲーム自体の「バックグラウンドで実行」設定です。オフだと、ほかのウィンドウを使っている間ゲームが止まり、新しい出来事も入植者の返事もありません。</BRTC_RunInBackgroundTip>
+  <BRTC_TabAll>すべて</BRTC_TabAll>
+  <BRTC_TabTalk>会話</BRTC_TabTalk>
+  <BRTC_TabGame>ゲーム</BRTC_TabGame>
+  <BRTC_FilterPerson>人物</BRTC_FilterPerson>
+  <BRTC_FilterPersonTip>一人の会話だけを表示</BRTC_FilterPersonTip>
+  <BRTC_Paused>一時停止中</BRTC_Paused>
+  <BRTC_PauseTip>ゲームを一時停止</BRTC_PauseTip>
+  <BRTC_ResumeTip>ゲームを再開</BRTC_ResumeTip>
+  <BRTC_TalkTo>{0}に話しかける</BRTC_TalkTo>
+  <BRTC_AllSettings>すべての設定...</BRTC_AllSettings>
+  <BRTC_SectionToast>チャットを閉じている間のポップアップ</BRTC_SectionToast>
+  <BRTC_ToastDanger>襲撃や死亡などの危険</BRTC_ToastDanger>
+  <BRTC_ToastLetters>その他の手紙</BRTC_ToastLetters>
+  <BRTC_ToastReplies>自分への返事</BRTC_ToastReplies>
+  <BRTC_ToastTalk>会話</BRTC_ToastTalk>
+  <BRTC_ToastTalkTip>会話はビジュアルノベル会話ウィンドウに表示されるため、それをオフにしているときだけ表示されます。</BRTC_ToastTalkTip>
+  <BRTC_ToastNotices>短い通知</BRTC_ToastNotices>
+  <BRTC_GameAlerts>警報と警告を表示</BRTC_GameAlerts>
+  <BRTC_GameAlertsTip>画面右端の一覧(「ベッドが必要」「食料不足」など)をチャットの上部にも表示し、新しい警報ごとに1行追加します。クリックするとその場所へ移動します。</BRTC_GameAlertsTip>
+  <BRTC_AlertCount>警報 {0}</BRTC_AlertCount>
+  <BRTC_AlertsShow>警報を表示</BRTC_AlertsShow>
+  <BRTC_AlertsFold>警報をたたむ</BRTC_AlertsFold>
+  <BRTC_ToastAlerts>食料不足などの警告</BRTC_ToastAlerts>
+  <BRTC_ToastAlertsTip>ゲームの緊急の警告です。娯楽不足などの日常的な警報はチャットにだけ表示されます。</BRTC_ToastAlertsTip>
+  <BRTC_QuickShow>チャットに表示</BRTC_QuickShow>
+  <BRTC_QuickAlerts>警報と警告</BRTC_QuickAlerts>
+  <BRTC_QuickLetters>手紙</BRTC_QuickLetters>
+  <BRTC_ToastsOn>ポップアップをオンにする</BRTC_ToastsOn>
+  <BRTC_QuickOther>その他の機能</BRTC_QuickOther>
+  <BRTC_QuickLauncher>フローティングチャットボタン</BRTC_QuickLauncher>
+  <BRTC_QuickInput>メッセージ入力欄</BRTC_QuickInput>
+  <BRTC_QuickApp>デスクトップアプリの接続</BRTC_QuickApp>
+  <BRTC_HideHead>ゲーム本来の表示を隠す</BRTC_HideHead>
+  <BRTC_HideLetters>画面右端のゲームの手紙を隠す</BRTC_HideLetters>
+  <BRTC_HideAlerts>画面右端のゲームの警報を隠す</BRTC_HideAlerts>
+  <BRTC_HideNotices>画面左上のゲームの通知を隠す</BRTC_HideNotices>
+  <BRTC_HideLettersTip>画面右端の手紙が表示されなくなり、チャットで読むようになります。効果音と自動一時停止はそのままです。返事が必要な手紙は、返事をするまでチャットの一番上に表示されます。チャットで手紙の表示をオフにすると、ゲームの手紙が再び表示されます。</BRTC_HideLettersTip>
+  <BRTC_HideAlertsTip>画面右端の警報リストが表示されなくなり、チャットの一番上で見るようになります。効果音はそのままです。チャットで警報の表示をオフにすると、ゲームのリストが再び表示されます。</BRTC_HideAlertsTip>
+  <BRTC_HideNoticesTip>画面左上の短い通知が表示されなくなり、チャットで読むようになります。「ここには建てられません」など、クリックへの返事は引き続き表示されます。チャットで短い通知の表示をオフにすると、ゲームの通知が再び表示されます。</BRTC_HideNoticesTip>
+  <BRTC_LetterWaiting>返事が必要な手紙です。クリックで開きます。</BRTC_LetterWaiting>
+</LanguageData>

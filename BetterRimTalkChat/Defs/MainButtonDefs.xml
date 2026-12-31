@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>BRTC_Chat</defName>
+    <label>chat</label>
+    <description>Open or close the RimTalk chat window.</description>
+    <workerClass>BetterRimTalkChat.MainButtonWorker_Chat</workerClass>
+    <order>78</order>
+    <iconPath>UI/BRTC_ChatIcon</iconPath>
+    <minimized>true</minimized>
+  </MainButtonDef>
+</Defs>

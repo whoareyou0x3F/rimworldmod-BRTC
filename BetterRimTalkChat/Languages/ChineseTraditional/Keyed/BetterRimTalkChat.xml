@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BRTC_SettingsCategory>Better RimTalk Chat</BRTC_SettingsCategory>
+  <BRTC_Title>RimTalk</BRTC_Title>
+  <BRTC_SettingsTip>設定</BRTC_SettingsTip>
+  <BRTC_VNOnTip>視覺小說對話框：開啟。點擊關閉。</BRTC_VNOnTip>
+  <BRTC_VNOffTip>視覺小說對話框：關閉。點擊開啟。</BRTC_VNOffTip>
+  <BRTC_FilterAll>全部</BRTC_FilterAll>
+  <BRTC_FilterTo>只顯示{0}的對話</BRTC_FilterTo>
+  <BRTC_Search>搜尋...</BRTC_Search>
+  <BRTC_Empty>還沒有對話。\n殖民者用 RimTalk 交談時，對話會出現在這裡。</BRTC_Empty>
+  <BRTC_NoMatch>沒有符合條件的對話。</BRTC_NoMatch>
+  <BRTC_NoRimTalk>未載入 RimTalk（或版本不受支援），因此沒有可顯示的內容。</BRTC_NoRimTalk>
+  <BRTC_NewMessages>{0} 則新訊息 ▼</BRTC_NewMessages>
+  <BRTC_Hour>{0}時</BRTC_Hour>
+  <BRTC_To>{0} → {1}</BRTC_To>
+  <BRTC_ToShort>→ {0}</BRTC_ToShort>
+  <BRTC_AvatarTip>{0}\n點擊：移到該角色\n右鍵：肖像與更多選項</BRTC_AvatarTip>
+  <BRTC_JumpTo>移到{0}</BRTC_JumpTo>
+  <BRTC_SetPortrait>設定自訂肖像...</BRTC_SetPortrait>
+  <BRTC_ResetPortrait>使用預設肖像</BRTC_ResetPortrait>
+  <BRTC_CopyLine>複製台詞</BRTC_CopyLine>
+  <BRTC_CopyWithName>連同名字複製</BRTC_CopyWithName>
+  <BRTC_Copied>已複製到剪貼簿。</BRTC_Copied>
+  <BRTC_ReplayVN>在視覺小說對話框中重播</BRTC_ReplayVN>
+  <BRTC_OpenChat>開啟聊天視窗</BRTC_OpenChat>
+  <BRTC_VNSkipAll>全部跳過（{0}）</BRTC_VNSkipAll>
+  <BRTC_VNTurnOff>關閉視覺小說對話框</BRTC_VNTurnOff>
+  <BRTC_PreviewLine>這是台詞在視覺小說對話框中的樣子。左鍵點擊跳過，右鍵開啟選單。</BRTC_PreviewLine>
+  <BRTC_Font_Tiny>小</BRTC_Font_Tiny>
+  <BRTC_Font_Small>中</BRTC_Font_Small>
+  <BRTC_Font_Medium>大</BRTC_Font_Medium>
+  <BRTC_TalkType_Urgent>緊急</BRTC_TalkType_Urgent>
+  <BRTC_TalkType_Hediff>健康</BRTC_TalkType_Hediff>
+  <BRTC_TalkType_LevelUp>升級</BRTC_TalkType_LevelUp>
+  <BRTC_TalkType_Chitchat>閒聊</BRTC_TalkType_Chitchat>
+  <BRTC_TalkType_Interaction>互動</BRTC_TalkType_Interaction>
+  <BRTC_TalkType_Event>事件</BRTC_TalkType_Event>
+  <BRTC_TalkType_QuestOffer>任務</BRTC_TalkType_QuestOffer>
+  <BRTC_TalkType_QuestEnd>任務結束</BRTC_TalkType_QuestEnd>
+  <BRTC_TalkType_Thought>想法</BRTC_TalkType_Thought>
+  <BRTC_TalkType_User>玩家</BRTC_TalkType_User>
+  <BRTC_TalkType_Announcement>公告</BRTC_TalkType_Announcement>
+  <BRTC_TalkType_Sleep>夢話</BRTC_TalkType_Sleep>
+  <BRTC_TalkType_Other>其他</BRTC_TalkType_Other>
+  <BRTC_PickerTitle>{0}的肖像</BRTC_PickerTitle>
+  <BRTC_PickerHelp>將 PNG 或 JPG 圖片放進：\n{0}\n然後在下方選擇。正方形圖片最適合當頭像；直長的圖片（站立的角色）會在視覺小說對話框中顯示為立繪。</BRTC_PickerHelp>
+  <BRTC_PickerCurrent>目前：{0}</BRTC_PickerCurrent>
+  <BRTC_PickerCurrentDefault>目前：角色本身的肖像</BRTC_PickerCurrentDefault>
+  <BRTC_OpenFolder>開啟肖像資料夾</BRTC_OpenFolder>
+  <BRTC_Refresh>重新整理</BRTC_Refresh>
+  <BRTC_UseDefault>使用預設肖像</BRTC_UseDefault>
+  <BRTC_EverySave>在所有存檔中用於同名角色</BRTC_EverySave>
+  <BRTC_PathHint>...或貼上電腦中圖片的完整路徑</BRTC_PathHint>
+  <BRTC_UsePath>使用此檔案</BRTC_UsePath>
+  <BRTC_NoImages>肖像資料夾中還沒有圖片。\n點擊「開啟肖像資料夾」，放入 PNG/JPG 檔案後點擊「重新整理」。</BRTC_NoImages>
+  <BRTC_BadImage>無法從 {0} 載入圖片</BRTC_BadImage>
+  <BRTC_FolderOpenFailed>無法開啟資料夾。位置：{0}</BRTC_FolderOpenFailed>
+  <BRTC_SectionWindow>聊天視窗</BRTC_SectionWindow>
+  <BRTC_ToggleWindow>開啟 / 關閉聊天視窗</BRTC_ToggleWindow>
+  <BRTC_OpenOnLoad>開始或載入遊戲時開啟聊天視窗</BRTC_OpenOnLoad>
+  <BRTC_MaxMessages>保留的台詞數：{0}</BRTC_MaxMessages>
+  <BRTC_FontSize>文字大小</BRTC_FontSize>
+  <BRTC_BgOpacity>背景不透明度：{0}</BRTC_BgOpacity>
+  <BRTC_Group>合併同一人連續的台詞</BRTC_Group>
+  <BRTC_Timestamps>顯示時間</BRTC_Timestamps>
+  <BRTC_Recipient>顯示對話對象</BRTC_Recipient>
+  <BRTC_TalkType>顯示對話類型（事件、想法、閒聊...）</BRTC_TalkType>
+  <BRTC_PlayerRight>自己的訊息顯示在右側</BRTC_PlayerRight>
+  <BRTC_RoundAvatars>圓形頭像</BRTC_RoundAvatars>
+  <BRTC_AvatarZoom>角色肖像縮放：{0}</BRTC_AvatarZoom>
+  <BRTC_CropY>自訂圖片裁切位置：{0}</BRTC_CropY>
+  <BRTC_CropYTip>直長的自訂圖片要以哪個部分作為正方形頭像。0% = 最上方，100% = 最下方。</BRTC_CropYTip>
+  <BRTC_ResetWindowPos>重設視窗位置</BRTC_ResetWindowPos>
+  <BRTC_ClearHistory>清除此存檔的聊天紀錄（{0} 行）</BRTC_ClearHistory>
+  <BRTC_ClearConfirm>要刪除此存檔的所有聊天紀錄嗎？此操作無法復原。</BRTC_ClearConfirm>
+  <BRTC_SectionVN>視覺小說對話框</BRTC_SectionVN>
+  <BRTC_VNEnabled>以視覺小說對話框顯示新台詞</BRTC_VNEnabled>
+  <BRTC_VNMode>顯示時機</BRTC_VNMode>
+  <BRTC_VNMode_Always>總是</BRTC_VNMode_Always>
+  <BRTC_VNMode_WhenChatClosed>只在聊天視窗關閉時</BRTC_VNMode_WhenChatClosed>
+  <BRTC_VNSpeed>打字速度（每秒字數）：{0}</BRTC_VNSpeed>
+  <BRTC_Instant>立即</BRTC_Instant>
+  <BRTC_VNHold>台詞停留秒數：{0}</BRTC_VNHold>
+  <BRTC_VNHoldTip>一句台詞顯示完後，切換到下一句前(沒有等待中的台詞時則是對話框關閉前)停留的時間。較長的台詞會多停留一些(每字 +0.025 秒)；等待中的台詞達 3 句以上時會加快播放。</BRTC_VNHoldTip>
+  <BRTC_VNIgnoreClicks>忽略對視覺小說對話框的點擊</BRTC_VNIgnoreClicks>
+  <BRTC_VNIgnoreClicksTip>開啟：對話框只負責顯示。點擊會直接傳到下方(地圖、按鈕)，不會再誤點跳過台詞，滑鼠停在上面也不會讓台詞暫停。台詞會自動往下播放，可在聊天視窗中回顧。</BRTC_VNIgnoreClicksTip>
+  <BRTC_VNWidth>對話框寬度：{0}</BRTC_VNWidth>
+  <BRTC_VNHeight>對話框高度：{0}</BRTC_VNHeight>
+  <BRTC_VNYOffset>對話框上移：{0}</BRTC_VNYOffset>
+  <BRTC_VNOpacity>對話框不透明度：{0}</BRTC_VNOpacity>
+  <BRTC_VNFont>文字大小</BRTC_VNFont>
+  <BRTC_VNSprite>以立繪顯示自訂圖片</BRTC_VNSprite>
+  <BRTC_VNSpriteTip>開啟：自訂圖片完整繪製，像視覺小說角色一樣站在對話框前方。關閉：裁切成對話框內的正方形肖像。</BRTC_VNSpriteTip>
+  <BRTC_VNSpriteHeight>立繪高度：{0}</BRTC_VNSpriteHeight>
+  <BRTC_VNPreview>預覽</BRTC_VNPreview>
+  <BRTC_SectionPortraits>肖像</BRTC_SectionPortraits>
+  <BRTC_PortraitsHelp>除非選擇了圖片，角色會使用本身的肖像。在聊天視窗中右鍵點擊肖像並選擇「設定自訂肖像」。圖片讀取位置：\n{0}</BRTC_PortraitsHelp>
+  <BRTC_ReloadImages>從磁碟重新載入圖片</BRTC_ReloadImages>
+  <BRTC_PlayerPortrait>你的肖像（RimTalk 玩家）</BRTC_PlayerPortrait>
+  <BRTC_None>無</BRTC_None>
+  <BRTC_GlobalPortraits>所有存檔共用的肖像（依名字）：</BRTC_GlobalPortraits>
+  <BRTC_Remove>移除</BRTC_Remove>
+  <BRTC_NoOneToTalk>沒有可以說話的對象</BRTC_NoOneToTalk>
+  <BRTC_RecipientTip>說話的對象。點擊以選擇其他人。</BRTC_RecipientTip>
+  <BRTC_ModeTalk>對話</BRTC_ModeTalk>
+  <BRTC_ModeSay>讓其發言</BRTC_ModeSay>
+  <BRTC_ModeTalkTip>對話：你對{0}說這句話，{0}會回答你。\n點擊切換為「讓其發言」。</BRTC_ModeTalkTip>
+  <BRTC_ModeSayTip>讓其發言：{0}會對周圍的人大聲說出這句話。\n點擊切換為「對話」。</BRTC_ModeSayTip>
+  <BRTC_InputHint>傳訊息給{0}...</BRTC_InputHint>
+  <BRTC_InputHintSay>要讓{0}說什麼？</BRTC_InputHintSay>
+  <BRTC_InputAIOff>RimTalk 已關閉，沒有人會回答</BRTC_InputAIOff>
+  <BRTC_SendTip>傳送（Enter）</BRTC_SendTip>
+  <BRTC_SendFailed>無法透過 RimTalk 傳送訊息。</BRTC_SendFailed>
+  <BRTC_Typing>{0}正在輸入</BRTC_Typing>
+  <BRTC_LauncherOpen>開啟聊天\n拖曳可移動，右鍵開啟選單。</BRTC_LauncherOpen>
+  <BRTC_LauncherClose>關閉聊天\n拖曳可移動，右鍵開啟選單。</BRTC_LauncherClose>
+  <BRTC_LauncherHide>隱藏此按鈕</BRTC_LauncherHide>
+  <BRTC_LauncherHidden>已隱藏聊天按鈕。可在模組設定中重新開啟，或使用底部列的「聊天」。</BRTC_LauncherHidden>
+  <BRTC_ShowLauncher>在地圖上顯示浮動聊天按鈕</BRTC_ShowLauncher>
+  <BRTC_ShowLauncherTip>地圖上會浮著一個開關聊天視窗的圓形按鈕，並顯示新台詞數。可拖曳到任何位置。</BRTC_ShowLauncherTip>
+  <BRTC_ShowMainButton>在底部列顯示「聊天」</BRTC_ShowMainButton>
+  <BRTC_ResetLauncherPos>重設聊天按鈕位置</BRTC_ResetLauncherPos>
+  <BRTC_ColorBubbles>以角色的顏色為對話氣泡上色</BRTC_ColorBubbles>
+  <BRTC_ColorBubblesTip>角色的顏色是其喜愛的顏色（理念 DLC 才有）。沒有喜愛顏色的角色會在此存檔中分配一個與現有顏色盡量不同的顏色。</BRTC_ColorBubblesTip>
+  <BRTC_PortraitsTitle>聊天肖像</BRTC_PortraitsTitle>
+  <BRTC_PortraitsTip>聊天肖像：可設定任何人的肖像，包括還沒說過話的角色</BRTC_PortraitsTip>
+  <BRTC_PortraitsIntro>殖民地的所有人，以及 RimTalk 可以對話或曾經說過話的人。「變更」選擇圖片，「更多」有其他選項。右鍵點擊一行也會開啟同樣的選單。</BRTC_PortraitsIntro>
+  <BRTC_PortraitDefault>角色本身的肖像</BRTC_PortraitDefault>
+  <BRTC_PortraitNone>無圖片（名字的第一個字）</BRTC_PortraitNone>
+  <BRTC_PortraitEverySave>（所有存檔）</BRTC_PortraitEverySave>
+  <BRTC_KindPlayer>你（RimTalk 玩家）</BRTC_KindPlayer>
+  <BRTC_KindDead>已死亡</BRTC_KindDead>
+  <BRTC_KindSlave>奴隸</BRTC_KindSlave>
+  <BRTC_KindPrisoner>囚犯</BRTC_KindPrisoner>
+  <BRTC_Change>變更...</BRTC_Change>
+  <BRTC_Default>預設</BRTC_Default>
+  <BRTC_More>更多</BRTC_More>
+  <BRTC_WaitPaused>已暫停：遊戲繼續後{0}才會回答。</BRTC_WaitPaused>
+  <BRTC_WaitSpeed>速度太快：此速度下 RimTalk 會關閉，{0}還無法回答。</BRTC_WaitSpeed>
+  <BRTC_Resume>繼續</BRTC_Resume>
+  <BRTC_ResumeOnSend>傳送訊息時繼續遊戲</BRTC_ResumeOnSend>
+  <BRTC_ResumeOnSendTip>RimTalk 只在遊戲進行中（且低於其「在此速度停用 AI」設定）時撰寫回覆。開啟後，傳送時會解除暫停或恢復正常速度，讓回覆能夠送達。</BRTC_ResumeOnSendTip>
+  <BRTC_ShowInputBar>顯示訊息輸入欄(和小人說話)</BRTC_ShowInputBar>
+  <BRTC_ShowInputBarTip>關閉後,聊天視窗只顯示對話,下方的訊息輸入欄會消失。</BRTC_ShowInputBarTip>
+  <BRTC_UseExpressive>使用 Rim AI Expressive Portraits 的肖像</BRTC_UseExpressive>
+  <BRTC_UseExpressiveTip>如果該模組已為小人生成肖像,聊天和視覺小說對話框會以小人當下的表情顯示它。在這裡自己選的圖片仍然優先。</BRTC_UseExpressiveTip>
+  <BRTC_UseAiVinci>使用 Rim AiVinci 的肖像</BRTC_UseAiVinci>
+  <BRTC_UseAiVinciTip>如果 Rim AiVinci 有小人的肖像，聊天視窗與視覺小說對話框會顯示該模組在資訊面板上方顯示的那張(包括開心、受傷等狀態專用的圖)。在這裡自己選的圖片與 Rim AI Expressive Portraits 仍然優先。</BRTC_UseAiVinciTip>
+  <BRTC_UseBottomLeft>使用 Bottom Left Portrait 的圖片</BRTC_UseBottomLeft>
+  <BRTC_UseBottomLeftTip>如果 Bottom Left Portrait 有角色(或其派系)的圖片，聊天視窗與視覺小說對話框也會顯示該模組在畫面左下角顯示的同一張圖片。在本模組選擇的圖片、Rim AI Expressive Portraits 與 Rim AiVinci 優先。</BRTC_UseBottomLeftTip>
+  <BRTC_PortraitFrom>來自 {0}</BRTC_PortraitFrom>
+  <BRTC_SectionGame>聊天中的遊戲訊息</BRTC_SectionGame>
+  <BRTC_GameLetters>顯示信件(襲擊、任務、出生...)</BRTC_GameLetters>
+  <BRTC_GameLettersTip>畫面右側的信件也會連同內容出現在聊天中。點擊可前往相關地點。</BRTC_GameLettersTip>
+  <BRTC_GameNotices>顯示左上角的簡短通知</BRTC_GameNotices>
+  <BRTC_GameNoticesTip>例如「研究完成」「有人受傷」。只是回應你點擊的提示(「無法在此建造」)不會列入。</BRTC_GameNoticesTip>
+  <BRTC_OpenLetter>開啟信件</BRTC_OpenLetter>
+  <BRTC_JumpThere>前往該處</BRTC_JumpThere>
+  <BRTC_GameRowJump>點擊:前往該處\n右鍵:更多</BRTC_GameRowJump>
+  <BRTC_GameRowOpen>點擊:開啟信件\n右鍵:更多</BRTC_GameRowOpen>
+  <BRTC_GameRowPlain>右鍵:複製</BRTC_GameRowPlain>
+  <BRTC_SectionApp>桌面應用程式</BRTC_SectionApp>
+  <BRTC_AppServer>允許這台電腦上的程式連線</BRTC_AppServer>
+  <BRTC_AppServerTip>開啟一個只有這台電腦能連上的小型伺服器(127.0.0.1)。桌面應用程式 Colony Messenger 用它在遊戲外顯示對話與遊戲訊息,並和殖民者說話。程式需要 Config/BetterRimTalkChat/app.json 中的金鑰。關閉時不會開啟任何連線。</BRTC_AppServerTip>
+  <BRTC_AppFailed>無法啟動:{0}</BRTC_AppFailed>
+  <BRTC_AppConnected>已連線(連接埠 {0})。</BRTC_AppConnected>
+  <BRTC_AppWaiting>已開啟,正在等待程式(連接埠 {0})。</BRTC_AppWaiting>
+  <BRTC_RunInBackground>RimWorld 不在最前面時仍繼續執行</BRTC_RunInBackground>
+  <BRTC_RunInBackgroundTip>遊戲本身的「在背景執行」選項。關閉時,使用其他視窗期間遊戲會停止,不會有新消息,殖民者也無法回答。</BRTC_RunInBackgroundTip>
+  <BRTC_TabAll>全部</BRTC_TabAll>
+  <BRTC_TabTalk>對話</BRTC_TabTalk>
+  <BRTC_TabGame>遊戲</BRTC_TabGame>
+  <BRTC_FilterPerson>人物</BRTC_FilterPerson>
+  <BRTC_FilterPersonTip>只顯示一個人的對話</BRTC_FilterPersonTip>
+  <BRTC_Paused>已暫停</BRTC_Paused>
+  <BRTC_PauseTip>暫停遊戲</BRTC_PauseTip>
+  <BRTC_ResumeTip>繼續遊戲</BRTC_ResumeTip>
+  <BRTC_TalkTo>和{0}說話</BRTC_TalkTo>
+  <BRTC_AllSettings>所有設定...</BRTC_AllSettings>
+  <BRTC_SectionToast>聊天視窗關閉時的彈出通知</BRTC_SectionToast>
+  <BRTC_ToastDanger>襲擊、死亡等危險</BRTC_ToastDanger>
+  <BRTC_ToastLetters>其他信件</BRTC_ToastLetters>
+  <BRTC_ToastReplies>給我的回答</BRTC_ToastReplies>
+  <BRTC_ToastTalk>對話</BRTC_ToastTalk>
+  <BRTC_ToastTalkTip>視覺小說對話框已會顯示對話,因此只在關閉該對話框時顯示。</BRTC_ToastTalkTip>
+  <BRTC_ToastNotices>簡短通知</BRTC_ToastNotices>
+  <BRTC_GameAlerts>顯示警報與警告</BRTC_GameAlerts>
+  <BRTC_GameAlertsTip>畫面右側邊緣的清單(「需要床」、「食物不足」等)也會顯示在聊天視窗上方,每個新警報會新增一行。點擊即可前往相關地點。</BRTC_GameAlertsTip>
+  <BRTC_AlertCount>警報 {0}</BRTC_AlertCount>
+  <BRTC_AlertsShow>展開警報</BRTC_AlertsShow>
+  <BRTC_AlertsFold>收起警報</BRTC_AlertsFold>
+  <BRTC_ToastAlerts>食物不足等警告</BRTC_ToastAlerts>
+  <BRTC_ToastAlertsTip>遊戲的緊急警告。缺少娛樂等日常警報只會顯示在聊天視窗中。</BRTC_ToastAlertsTip>
+  <BRTC_QuickShow>顯示在聊天視窗</BRTC_QuickShow>
+  <BRTC_QuickAlerts>警報與警告</BRTC_QuickAlerts>
+  <BRTC_QuickLetters>信件</BRTC_QuickLetters>
+  <BRTC_ToastsOn>開啟彈出通知</BRTC_ToastsOn>
+  <BRTC_QuickOther>其他功能</BRTC_QuickOther>
+  <BRTC_QuickLauncher>浮動聊天按鈕</BRTC_QuickLauncher>
+  <BRTC_QuickInput>訊息輸入列</BRTC_QuickInput>
+  <BRTC_QuickApp>桌面應用程式連線</BRTC_QuickApp>
+  <BRTC_HideHead>隱藏遊戲原本的顯示</BRTC_HideHead>
+  <BRTC_HideLetters>隱藏畫面右側的遊戲信件</BRTC_HideLetters>
+  <BRTC_HideAlerts>隱藏畫面右側的遊戲警報</BRTC_HideAlerts>
+  <BRTC_HideNotices>隱藏畫面左上角的遊戲通知</BRTC_HideNotices>
+  <BRTC_HideLettersTip>畫面右側不再顯示信件,改在聊天視窗閱讀。音效與自動暫停不變。需要回覆的信件會一直顯示在聊天視窗最上方,直到你回覆為止。若聊天視窗不顯示信件,遊戲原本的信件會再次出現。</BRTC_HideLettersTip>
+  <BRTC_HideAlertsTip>畫面右側不再顯示警報清單,改在聊天視窗最上方查看。音效不變。若聊天視窗不顯示警報,遊戲原本的清單會再次出現。</BRTC_HideAlertsTip>
+  <BRTC_HideNoticesTip>畫面左上角不再顯示簡短通知,改在聊天視窗閱讀。回應你點擊的提示(例如「無法在此建造」)仍會顯示。若聊天視窗不顯示簡短通知,遊戲原本的通知會再次出現。</BRTC_HideNoticesTip>
+  <BRTC_LetterWaiting>這封信件需要回覆。點擊即可開啟。</BRTC_LetterWaiting>
+</LanguageData>

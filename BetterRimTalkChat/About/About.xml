@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Better RimTalk Chat Interface</name>
+  <author>Whoareyou</author>
+  <packageId>whoareyou.BetterRimTalkChat</packageId>
+  <modVersion>0.5.0</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>cj.rimtalk</packageId>
+      <displayName>RimTalk</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3551203752</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>cj.rimtalk</li>
+    <li>mint.rimaiportrait</li>
+    <li>Maiya.RimAiVinci</li>
+    <li>Udon.BottomLeftPortrait</li>
+  </loadAfter>
+  <description>Displays your colonists' RimTalk conversations in a messenger-style chat window and a visual novel dialogue box. Browse past conversations and talk directly to your colonists. The game's letters and notices (raids, quests, research...) appear in the chat too.
+
+Important: Profile and portrait images aren't included with this mod. You'll need to provide them yourself.
+Or Highly recommended: Rim AI Expressive Portraits ( https://steamcommunity.com/sharedfiles/filedetails/?id=3807141622 ). It makes AI portraits of your colonists, and with it this mod shows them in the chat and the visual novel box automatically.
+Also works with Rim AiVinci and Bottom Left Portrait: the pictures they show for a pawn appear in the chat too.
+
+Requires Harmony and RimTalk. Supports RimWorld 1.6 and 1.7.
+
+Interface languages: English, Korean, Japanese, Traditional Chinese, and Simplified Chinese.
+
+Coding: Claude
+Translation: ChatGPT
+
+[한국어]
+정착민들의 RimTalk 대화를 메신저 채팅창과 비주얼 노벨 대화창으로 보여 주는 모드입니다. 지난 대화를 모아 보고 정착민에게 직접 말을 걸 수 있습니다. 습격, 퀘스트, 연구 완료 같은 게임의 편지와 알림도 채팅에 함께 나옵니다.
+
+중요: 이 모드에는 프로필·초상화 이미지가 포함되어 있지 않습니다. 사용할 이미지는 별도로 준비해 주세요.
+또는 강력 추천: Rim AI Expressive Portraits ( https://steamcommunity.com/sharedfiles/filedetails/?id=3807141622 ). 정착민의 AI 초상화를 만들어 주는 모드로, 함께 쓰면 그 초상화가 채팅창과 비주얼 노벨 대화창에 자동으로 나옵니다.
+Rim AiVinci, Bottom Left Portrait와도 함께 쓸 수 있습니다. 그 모드들이 폰에게 보여 주는 그림이 채팅에도 나옵니다.
+
+Harmony와 RimTalk가 필요합니다. RimWorld 1.6과 1.7을 지원합니다.
+
+코딩: Claude
+번역: ChatGPT
+
+[日本語]
+入植者たちのRimTalkの会話を、メッセンジャー風のチャット画面とビジュアルノベル風の会話ウィンドウで表示するMODです。過去の会話を読み返したり、入植者に直接話しかけたりできます。襲撃、クエスト、研究完了などのゲームの手紙や通知もチャットに表示されます。
+
+重要：このMODにはプロフィール画像や肖像画は付属していません。使用する画像は別途ご用意ください。
+または、強くおすすめ：Rim AI Expressive Portraits ( https://steamcommunity.com/sharedfiles/filedetails/?id=3807141622 )。入植者のAI肖像画を作るMODで、一緒に使うとその肖像画がチャット画面とビジュアルノベル風の会話ウィンドウに自動で表示されます。
+Rim AiVinci と Bottom Left Portrait にも対応しています。それらのMODがポーンに表示する絵がチャットにも表示されます。
+
+HarmonyとRimTalkが必要です。RimWorld 1.6・1.7に対応しています。
+
+コーディング：Claude
+翻訳：ChatGPT
+
+[繁體中文]
+以通訊軟體風格的聊天視窗與視覺小說式對話框，呈現殖民者的 RimTalk 對話。可回顧過往對話，也能直接與殖民者交談。襲擊、任務、研究完成等遊戲信件與通知也會出現在聊天中。
+
+重要：本模組未附頭像或肖像圖片，所需圖片請自行準備。
+或強烈推薦：Rim AI Expressive Portraits ( https://steamcommunity.com/sharedfiles/filedetails/?id=3807141622 )。這個模組會為殖民者生成 AI 肖像；與本模組一起使用時，這些肖像會自動顯示在聊天視窗與視覺小說對話框中。
+也支援 Rim AiVinci 與 Bottom Left Portrait：這些模組為角色顯示的圖片也會出現在聊天中。
+
+需要 Harmony 與 RimTalk。支援 RimWorld 1.6 與 1.7。
+
+程式設計：Claude
+翻譯：ChatGPT
+
+[简体中文]
+以聊天软件风格的聊天窗口和视觉小说式对话框，呈现殖民者的 RimTalk 对话。可以回顾过往对话，也能直接与殖民者交谈。袭击、任务、研究完成等游戏信件与通知也会出现在聊天中。
+
+重要：本模组不提供头像或肖像图片，所需图片请自行准备。
+或强烈推荐：Rim AI Expressive Portraits ( https://steamcommunity.com/sharedfiles/filedetails/?id=3807141622 )。该模组会为殖民者生成 AI 肖像；与本模组一起使用时，这些肖像会自动显示在聊天窗口和视觉小说对话框中。
+也支持 Rim AiVinci 和 Bottom Left Portrait：这些模组为小人显示的图片也会出现在聊天中。
+
+需要 Harmony 和 RimTalk。支持 RimWorld 1.6 和 1.7。
+
+编程：Claude
+翻译：ChatGPT</description>
+</ModMetaData>

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BRTC_SettingsCategory>Better RimTalk Chat</BRTC_SettingsCategory>
+  <BRTC_Title>RimTalk</BRTC_Title>
+  <BRTC_SettingsTip>Settings</BRTC_SettingsTip>
+  <BRTC_VNOnTip>Visual novel box: on. Click to turn off.</BRTC_VNOnTip>
+  <BRTC_VNOffTip>Visual novel box: off. Click to turn on.</BRTC_VNOffTip>
+  <BRTC_FilterAll>Everyone</BRTC_FilterAll>
+  <BRTC_FilterTo>Show only {0}'s conversations</BRTC_FilterTo>
+  <BRTC_Search>Search...</BRTC_Search>
+  <BRTC_Empty>No conversations yet.\nRimTalk dialogue will appear here as your colonists talk.</BRTC_Empty>
+  <BRTC_NoMatch>Nothing matches this filter.</BRTC_NoMatch>
+  <BRTC_NoRimTalk>RimTalk isn't loaded (or this version isn't supported), so there is nothing to show.</BRTC_NoRimTalk>
+  <BRTC_NewMessages>{0} new ▼</BRTC_NewMessages>
+  <BRTC_Hour>{0}h</BRTC_Hour>
+  <BRTC_To>{0} → {1}</BRTC_To>
+  <BRTC_ToShort>→ {0}</BRTC_ToShort>
+  <BRTC_AvatarTip>{0}\nClick: jump to them\nRight-click: portrait and more</BRTC_AvatarTip>
+  <BRTC_JumpTo>Jump to {0}</BRTC_JumpTo>
+  <BRTC_SetPortrait>Set custom portrait...</BRTC_SetPortrait>
+  <BRTC_ResetPortrait>Use default portrait</BRTC_ResetPortrait>
+  <BRTC_CopyLine>Copy line</BRTC_CopyLine>
+  <BRTC_CopyWithName>Copy line with name</BRTC_CopyWithName>
+  <BRTC_Copied>Copied to clipboard.</BRTC_Copied>
+  <BRTC_ReplayVN>Show in visual novel box</BRTC_ReplayVN>
+  <BRTC_OpenChat>Open chat window</BRTC_OpenChat>
+  <BRTC_VNSkipAll>Skip all ({0})</BRTC_VNSkipAll>
+  <BRTC_VNTurnOff>Turn off the visual novel box</BRTC_VNTurnOff>
+  <BRTC_PreviewLine>This is how a line of dialogue looks in the visual novel box. Click to skip, right-click for options.</BRTC_PreviewLine>
+
+  <BRTC_Font_Tiny>Small</BRTC_Font_Tiny>
+  <BRTC_Font_Small>Normal</BRTC_Font_Small>
+  <BRTC_Font_Medium>Large</BRTC_Font_Medium>
+
+  <BRTC_TalkType_Urgent>Urgent</BRTC_TalkType_Urgent>
+  <BRTC_TalkType_Hediff>Health</BRTC_TalkType_Hediff>
+  <BRTC_TalkType_LevelUp>Level up</BRTC_TalkType_LevelUp>
+  <BRTC_TalkType_Chitchat>Chitchat</BRTC_TalkType_Chitchat>
+  <BRTC_TalkType_Interaction>Interaction</BRTC_TalkType_Interaction>
+  <BRTC_TalkType_Event>Event</BRTC_TalkType_Event>
+  <BRTC_TalkType_QuestOffer>Quest</BRTC_TalkType_QuestOffer>
+  <BRTC_TalkType_QuestEnd>Quest end</BRTC_TalkType_QuestEnd>
+  <BRTC_TalkType_Thought>Thought</BRTC_TalkType_Thought>
+  <BRTC_TalkType_User>Player</BRTC_TalkType_User>
+  <BRTC_TalkType_Announcement>Announcement</BRTC_TalkType_Announcement>
+  <BRTC_TalkType_Sleep>Sleep talk</BRTC_TalkType_Sleep>
+  <BRTC_TalkType_Other>Other</BRTC_TalkType_Other>
+
+  <!-- portrait picker -->
+  <BRTC_PickerTitle>Portrait for {0}</BRTC_PickerTitle>
+  <BRTC_PickerHelp>Put PNG or JPG images in:\n{0}\nthen pick one below. Square images make the best avatars; tall images (a character standing) are shown as a sprite in the visual novel box.</BRTC_PickerHelp>
+  <BRTC_PickerCurrent>Current: {0}</BRTC_PickerCurrent>
+  <BRTC_PickerCurrentDefault>Current: the pawn's own portrait</BRTC_PickerCurrentDefault>
+  <BRTC_OpenFolder>Open portraits folder</BRTC_OpenFolder>
+  <BRTC_Refresh>Refresh</BRTC_Refresh>
+  <BRTC_UseDefault>Use default portrait</BRTC_UseDefault>
+  <BRTC_EverySave>Use for this name in every save</BRTC_EverySave>
+  <BRTC_PathHint>...or paste the full path of an image anywhere on your PC</BRTC_PathHint>
+  <BRTC_UsePath>Use this file</BRTC_UsePath>
+  <BRTC_NoImages>No images in the portraits folder yet.\nClick "Open portraits folder", copy some PNG/JPG files in, then "Refresh".</BRTC_NoImages>
+  <BRTC_BadImage>Couldn't load an image from {0}</BRTC_BadImage>
+  <BRTC_FolderOpenFailed>Couldn't open the folder. It is: {0}</BRTC_FolderOpenFailed>
+
+  <!-- settings -->
+  <BRTC_SectionWindow>Chat window</BRTC_SectionWindow>
+  <BRTC_ToggleWindow>Open / close chat window</BRTC_ToggleWindow>
+  <BRTC_OpenOnLoad>Open the chat window when a game starts or loads</BRTC_OpenOnLoad>
+  <BRTC_MaxMessages>Lines kept in history: {0}</BRTC_MaxMessages>
+  <BRTC_FontSize>Text size</BRTC_FontSize>
+  <BRTC_BgOpacity>Background opacity: {0}</BRTC_BgOpacity>
+  <BRTC_Group>Group consecutive lines from the same speaker</BRTC_Group>
+  <BRTC_Timestamps>Show time</BRTC_Timestamps>
+  <BRTC_Recipient>Show who they are talking to</BRTC_Recipient>
+  <BRTC_TalkType>Show the kind of talk (event, thought, chitchat...)</BRTC_TalkType>
+  <BRTC_PlayerRight>Show my own messages on the right</BRTC_PlayerRight>
+  <BRTC_RoundAvatars>Round avatars</BRTC_RoundAvatars>
+  <BRTC_AvatarZoom>Pawn portrait zoom: {0}</BRTC_AvatarZoom>
+  <BRTC_CropY>Custom image crop position: {0}</BRTC_CropY>
+  <BRTC_CropYTip>For tall custom images: which part becomes the square avatar. 0% = the very top, 100% = the bottom.</BRTC_CropYTip>
+  <BRTC_ResetWindowPos>Reset window position</BRTC_ResetWindowPos>
+  <BRTC_ClearHistory>Clear this save's chat history ({0} lines)</BRTC_ClearHistory>
+  <BRTC_ClearConfirm>Delete every line of chat history in this save? This can't be undone.</BRTC_ClearConfirm>
+
+  <BRTC_SectionVN>Visual novel box</BRTC_SectionVN>
+  <BRTC_VNEnabled>Show new lines in a visual novel box</BRTC_VNEnabled>
+  <BRTC_VNMode>When to show it</BRTC_VNMode>
+  <BRTC_VNMode_Always>Always</BRTC_VNMode_Always>
+  <BRTC_VNMode_WhenChatClosed>Only while the chat window is closed</BRTC_VNMode_WhenChatClosed>
+  <BRTC_VNSpeed>Typing speed (characters per second): {0}</BRTC_VNSpeed>
+  <BRTC_Instant>instant</BRTC_Instant>
+  <BRTC_VNHold>Seconds to keep a line on screen: {0}</BRTC_VNHold>
+  <BRTC_VNHoldTip>How long a finished line stays before the next one (or before the box closes when nothing is waiting). Longer lines stay a little longer (+0.025 s per character); with 3 or more lines waiting it plays faster.</BRTC_VNHoldTip>
+  <BRTC_VNIgnoreClicks>Ignore clicks on the visual novel box</BRTC_VNIgnoreClicks>
+  <BRTC_VNIgnoreClicksTip>On: the box is only shown. Clicks go to whatever is under it (the map, buttons), so nothing skips a line by accident, and hovering no longer holds the line. Lines still move on by themselves; you can skip them from the chat window.</BRTC_VNIgnoreClicksTip>
+  <BRTC_VNWidth>Box width: {0}</BRTC_VNWidth>
+  <BRTC_VNHeight>Box height: {0}</BRTC_VNHeight>
+  <BRTC_VNYOffset>Raise the box by: {0}</BRTC_VNYOffset>
+  <BRTC_VNOpacity>Box opacity: {0}</BRTC_VNOpacity>
+  <BRTC_VNFont>Text size</BRTC_VNFont>
+  <BRTC_VNSprite>Show custom images as a standing sprite</BRTC_VNSprite>
+  <BRTC_VNSpriteTip>On: a custom image is drawn whole, standing on the box like a visual novel character. Off: it is cropped into the square portrait inside the box.</BRTC_VNSpriteTip>
+  <BRTC_VNSpriteHeight>Sprite height: {0}</BRTC_VNSpriteHeight>
+  <BRTC_VNPreview>Preview</BRTC_VNPreview>
+
+  <BRTC_SectionPortraits>Portraits</BRTC_SectionPortraits>
+  <BRTC_PortraitsHelp>Pawns use their own portrait unless you choose an image. Right-click a portrait in the chat window and pick "Set custom portrait". Images are read from:\n{0}</BRTC_PortraitsHelp>
+  <BRTC_ReloadImages>Reload images from disk</BRTC_ReloadImages>
+  <BRTC_PlayerPortrait>Your portrait (as RimTalk's player)</BRTC_PlayerPortrait>
+  <BRTC_None>none</BRTC_None>
+  <BRTC_GlobalPortraits>Portraits used in every save (by name):</BRTC_GlobalPortraits>
+  <BRTC_Remove>Remove</BRTC_Remove>
+
+  <!-- input bar -->
+  <BRTC_NoOneToTalk>No one to talk to</BRTC_NoOneToTalk>
+  <BRTC_RecipientTip>Who you talk to. Click to pick someone else.</BRTC_RecipientTip>
+  <BRTC_ModeTalk>Talk</BRTC_ModeTalk>
+  <BRTC_ModeSay>Make say</BRTC_ModeSay>
+  <BRTC_ModeTalkTip>Talk: you say this to {0}, and {0} answers you.\nClick to switch to "Make say".</BRTC_ModeTalkTip>
+  <BRTC_ModeSayTip>Make say: {0} says this out loud to the people around them.\nClick to switch to "Talk".</BRTC_ModeSayTip>
+  <BRTC_InputHint>Message {0}...</BRTC_InputHint>
+  <BRTC_InputHintSay>What should {0} say?</BRTC_InputHintSay>
+  <BRTC_InputAIOff>RimTalk is turned off, so no one will answer</BRTC_InputAIOff>
+  <BRTC_SendTip>Send (Enter)</BRTC_SendTip>
+  <BRTC_SendFailed>Couldn't send the message through RimTalk.</BRTC_SendFailed>
+  <BRTC_Typing>{0} is typing</BRTC_Typing>
+
+  <!-- floating button -->
+  <BRTC_LauncherOpen>Open chat\nDrag to move. Right-click for options.</BRTC_LauncherOpen>
+  <BRTC_LauncherClose>Close chat\nDrag to move. Right-click for options.</BRTC_LauncherClose>
+  <BRTC_LauncherHide>Hide this button</BRTC_LauncherHide>
+  <BRTC_LauncherHidden>Chat button hidden. Turn it back on in the mod settings, or use "Chat" on the bottom bar.</BRTC_LauncherHidden>
+  <BRTC_ShowLauncher>Show the floating chat button on the map</BRTC_ShowLauncher>
+  <BRTC_ShowLauncherTip>A round button over the map that opens and closes the chat window, with a count of new lines. Drag it anywhere.</BRTC_ShowLauncherTip>
+  <BRTC_ShowMainButton>Show "Chat" on the bottom bar</BRTC_ShowMainButton>
+  <BRTC_ResetLauncherPos>Reset chat button position</BRTC_ResetLauncherPos>
+
+  <BRTC_ColorBubbles>Color each pawn's bubbles with their color</BRTC_ColorBubbles>
+  <BRTC_ColorBubblesTip>A pawn's color is their favorite color (Ideology gives pawns one). Pawns without one get a color picked for this save, as different as possible from the colors already in use.</BRTC_ColorBubblesTip>
+
+  <!-- portraits window -->
+  <BRTC_PortraitsTitle>Chat portraits</BRTC_PortraitsTitle>
+  <BRTC_PortraitsTip>Chat portraits: set anyone's portrait, even if they haven't talked yet</BRTC_PortraitsTip>
+  <BRTC_PortraitsIntro>Everyone in your colony, plus anyone RimTalk can talk to or who has spoken. Change picks an image; More has the other options. Right-click a row for the same menu.</BRTC_PortraitsIntro>
+  <BRTC_PortraitDefault>pawn's own portrait</BRTC_PortraitDefault>
+  <BRTC_PortraitNone>no image (first letter of the name)</BRTC_PortraitNone>
+  <BRTC_PortraitEverySave>(every save)</BRTC_PortraitEverySave>
+  <BRTC_KindPlayer>you (RimTalk player)</BRTC_KindPlayer>
+  <BRTC_KindDead>dead</BRTC_KindDead>
+  <BRTC_KindSlave>slave</BRTC_KindSlave>
+  <BRTC_KindPrisoner>prisoner</BRTC_KindPrisoner>
+  <BRTC_Change>Change...</BRTC_Change>
+  <BRTC_Default>Default</BRTC_Default>
+  <BRTC_More>More</BRTC_More>
+
+  <BRTC_WaitPaused>Paused: {0} answers once the game runs.</BRTC_WaitPaused>
+  <BRTC_WaitSpeed>Too fast: RimTalk is off at this speed, so {0} can't answer yet.</BRTC_WaitSpeed>
+  <BRTC_Resume>Resume</BRTC_Resume>
+  <BRTC_ResumeOnSend>Resume the game when I send a message</BRTC_ResumeOnSend>
+  <BRTC_ResumeOnSendTip>RimTalk only writes replies while the game runs (and not above its "disable AI at speed" setting). With this on, sending unpauses the game, or slows it to normal speed, so the reply comes.</BRTC_ResumeOnSendTip>
+  <BRTC_ShowInputBar>Show the message bar (to talk to pawns)</BRTC_ShowInputBar>
+  <BRTC_ShowInputBarTip>Off: the chat window only shows the conversations, without the bar at the bottom for writing to pawns.</BRTC_ShowInputBarTip>
+  <BRTC_UseExpressive>Use Rim AI Expressive Portraits</BRTC_UseExpressive>
+  <BRTC_UseExpressiveTip>When that mod has made portraits for a pawn, the chat and the visual novel box show them, with the expression it shows for the pawn right now. A picture you choose here still comes first.</BRTC_UseExpressiveTip>
+  <BRTC_UseAiVinci>Use Rim AiVinci portraits</BRTC_UseAiVinci>
+  <BRTC_UseAiVinciTip>When Rim AiVinci has a portrait for a pawn, the chat and the visual novel box show the one it shows above the inspect pane (including its pictures for moods such as happy or injured). A picture you choose here, and Rim AI Expressive Portraits, still come first.</BRTC_UseAiVinciTip>
+  <BRTC_UseBottomLeft>Use Bottom Left Portrait pictures</BRTC_UseBottomLeft>
+  <BRTC_UseBottomLeftTip>When Bottom Left Portrait has a picture for a pawn (or for its faction), the chat and the visual novel box show the same picture that mod shows in the bottom-left corner. A picture chosen in this mod, Rim AI Expressive Portraits and Rim AiVinci come first.</BRTC_UseBottomLeftTip>
+  <BRTC_PortraitFrom>from {0}</BRTC_PortraitFrom>
+
+  <BRTC_SectionGame>Game messages in the chat</BRTC_SectionGame>
+  <BRTC_GameLetters>Show letters (raids, quests, births...)</BRTC_GameLetters>
+  <BRTC_GameLettersTip>The letters on the right side of the screen also appear in the chat, with their text. Click one to go to the place it is about.</BRTC_GameLettersTip>
+  <BRTC_GameNotices>Show the short notices at the top left</BRTC_GameNotices>
+  <BRTC_GameNoticesTip>"Research finished", "someone is hurt" and so on. Notices that only answer your click ("can't build here") are left out.</BRTC_GameNoticesTip>
+  <BRTC_OpenLetter>Open the letter</BRTC_OpenLetter>
+  <BRTC_JumpThere>Go there</BRTC_JumpThere>
+  <BRTC_GameRowJump>Click: go there\nRight-click: more</BRTC_GameRowJump>
+  <BRTC_GameRowOpen>Click: open the letter\nRight-click: more</BRTC_GameRowOpen>
+  <BRTC_GameRowPlain>Right-click: copy</BRTC_GameRowPlain>
+  <BRTC_SectionApp>Desktop app</BRTC_SectionApp>
+  <BRTC_AppServer>Let programs on this PC connect</BRTC_AppServer>
+  <BRTC_AppServerTip>Turns on a small server that only this PC can reach (127.0.0.1). The desktop app Colony Messenger uses it to show conversations and game messages outside the game, and to talk to your colonists. Programs need the key in Config/BetterRimTalkChat/app.json. Off: nothing is opened.</BRTC_AppServerTip>
+  <BRTC_AppFailed>Couldn't start: {0}</BRTC_AppFailed>
+  <BRTC_AppConnected>Connected (port {0}).</BRTC_AppConnected>
+  <BRTC_AppWaiting>On, waiting for a program (port {0}).</BRTC_AppWaiting>
+  <BRTC_RunInBackground>Keep RimWorld running when it isn't in front</BRTC_RunInBackground>
+  <BRTC_RunInBackgroundTip>The game's own "run in background" option. Without it the game stops while you use another window, so nothing new happens and colonists can't answer.</BRTC_RunInBackgroundTip>
+
+  <BRTC_TabAll>All</BRTC_TabAll>
+  <BRTC_TabTalk>Talk</BRTC_TabTalk>
+  <BRTC_TabGame>Game</BRTC_TabGame>
+  <BRTC_FilterPerson>Person</BRTC_FilterPerson>
+  <BRTC_FilterPersonTip>Show only one person's conversations</BRTC_FilterPersonTip>
+  <BRTC_Paused>Paused</BRTC_Paused>
+  <BRTC_PauseTip>Pause the game</BRTC_PauseTip>
+  <BRTC_ResumeTip>Resume the game</BRTC_ResumeTip>
+  <BRTC_TalkTo>Talk to {0}</BRTC_TalkTo>
+  <BRTC_AllSettings>All settings...</BRTC_AllSettings>
+  <BRTC_SectionToast>Pop-ups while the chat is closed</BRTC_SectionToast>
+  <BRTC_ToastDanger>Raids, deaths and other danger</BRTC_ToastDanger>
+  <BRTC_ToastLetters>Other letters</BRTC_ToastLetters>
+  <BRTC_ToastReplies>Answers to me</BRTC_ToastReplies>
+  <BRTC_ToastTalk>Conversations</BRTC_ToastTalk>
+  <BRTC_ToastTalkTip>The visual novel box already shows conversations: this is for when that box is turned off.</BRTC_ToastTalkTip>
+  <BRTC_ToastNotices>Short notices</BRTC_ToastNotices>
+
+  <BRTC_GameAlerts>Show alerts and warnings</BRTC_GameAlerts>
+  <BRTC_GameAlertsTip>The list at the right edge of the screen ("need beds", "low food") also appears at the top of the chat, and each new alert gets a line. Click one to go to the place it is about.</BRTC_GameAlertsTip>
+  <BRTC_AlertCount>Alerts {0}</BRTC_AlertCount>
+  <BRTC_AlertsShow>Show the alerts</BRTC_AlertsShow>
+  <BRTC_AlertsFold>Fold the alerts</BRTC_AlertsFold>
+  <BRTC_ToastAlerts>Warnings such as low food</BRTC_ToastAlerts>
+  <BRTC_ToastAlertsTip>The game's urgent warnings. Everyday ones, such as missing recreation, only show in the chat.</BRTC_ToastAlertsTip>
+
+  <BRTC_QuickShow>Show in the chat</BRTC_QuickShow>
+  <BRTC_QuickAlerts>Alerts and warnings</BRTC_QuickAlerts>
+  <BRTC_QuickLetters>Letters</BRTC_QuickLetters>
+  <BRTC_ToastsOn>Pop-ups on</BRTC_ToastsOn>
+  <BRTC_QuickOther>Other features</BRTC_QuickOther>
+  <BRTC_QuickLauncher>Floating chat button</BRTC_QuickLauncher>
+  <BRTC_QuickInput>Message bar</BRTC_QuickInput>
+  <BRTC_QuickApp>Desktop app connection</BRTC_QuickApp>
+
+  <BRTC_HideHead>Hide the game's own display</BRTC_HideHead>
+  <BRTC_HideLetters>Hide the game's own letters at the right edge</BRTC_HideLetters>
+  <BRTC_HideAlerts>Hide the game's own alerts at the right edge</BRTC_HideAlerts>
+  <BRTC_HideNotices>Hide the game's own notices at the top left</BRTC_HideNotices>
+  <BRTC_HideLettersTip>The letters at the right edge of the screen are no longer drawn: you read them in the chat. Sounds and automatic pausing stay. Letters that need an answer stand at the top of the chat until you answer them. If the chat doesn't show letters, the game's own come back.</BRTC_HideLettersTip>
+  <BRTC_HideAlertsTip>The alert list at the right edge of the screen is no longer drawn: you see it at the top of the chat. Sounds stay. If the chat doesn't show alerts, the game's own list comes back.</BRTC_HideAlertsTip>
+  <BRTC_HideNoticesTip>The short notices at the top left are no longer drawn: you read them in the chat. Answers to your own clicks, such as "can't build here", still appear there. If the chat doesn't show notices, the game's own come back.</BRTC_HideNoticesTip>
+  <BRTC_LetterWaiting>This letter needs an answer. Click to open it.</BRTC_LetterWaiting>
+</LanguageData>

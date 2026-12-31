@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BRTC_SettingsCategory>Better RimTalk Chat</BRTC_SettingsCategory>
+  <BRTC_Title>RimTalk</BRTC_Title>
+  <BRTC_SettingsTip>설정</BRTC_SettingsTip>
+  <BRTC_VNOnTip>비주얼 노벨 대화창: 켜짐. 클릭하면 끕니다.</BRTC_VNOnTip>
+  <BRTC_VNOffTip>비주얼 노벨 대화창: 꺼짐. 클릭하면 켭니다.</BRTC_VNOffTip>
+  <BRTC_FilterAll>전체</BRTC_FilterAll>
+  <BRTC_FilterTo>{0}의 대화만 보기</BRTC_FilterTo>
+  <BRTC_Search>검색...</BRTC_Search>
+  <BRTC_Empty>아직 대화가 없습니다.\n정착민이 RimTalk로 대화하면 여기에 표시됩니다.</BRTC_Empty>
+  <BRTC_NoMatch>조건에 맞는 대화가 없습니다.</BRTC_NoMatch>
+  <BRTC_NoRimTalk>RimTalk가 없거나 지원하지 않는 버전이라 표시할 내용이 없습니다.</BRTC_NoRimTalk>
+  <BRTC_NewMessages>새 메시지 {0}개 ▼</BRTC_NewMessages>
+  <BRTC_Hour>{0}시</BRTC_Hour>
+  <BRTC_To>{0} → {1}</BRTC_To>
+  <BRTC_ToShort>→ {0}</BRTC_ToShort>
+  <BRTC_AvatarTip>{0}\n클릭: 해당 폰으로 이동\n우클릭: 초상화 설정 등</BRTC_AvatarTip>
+  <BRTC_JumpTo>{0}(으)로 이동</BRTC_JumpTo>
+  <BRTC_SetPortrait>커스텀 초상화 지정...</BRTC_SetPortrait>
+  <BRTC_ResetPortrait>기본 초상화 사용</BRTC_ResetPortrait>
+  <BRTC_CopyLine>대사 복사</BRTC_CopyLine>
+  <BRTC_CopyWithName>이름과 함께 복사</BRTC_CopyWithName>
+  <BRTC_Copied>클립보드에 복사했습니다.</BRTC_Copied>
+  <BRTC_ReplayVN>비주얼 노벨 대화창으로 다시 보기</BRTC_ReplayVN>
+  <BRTC_OpenChat>채팅창 열기</BRTC_OpenChat>
+  <BRTC_VNSkipAll>모두 건너뛰기 ({0})</BRTC_VNSkipAll>
+  <BRTC_VNTurnOff>비주얼 노벨 대화창 끄기</BRTC_VNTurnOff>
+  <BRTC_PreviewLine>비주얼 노벨 대화창에서는 대사가 이렇게 보입니다. 클릭하면 넘기고, 우클릭하면 메뉴가 열립니다.</BRTC_PreviewLine>
+
+  <BRTC_Font_Tiny>작게</BRTC_Font_Tiny>
+  <BRTC_Font_Small>보통</BRTC_Font_Small>
+  <BRTC_Font_Medium>크게</BRTC_Font_Medium>
+
+  <BRTC_TalkType_Urgent>긴급</BRTC_TalkType_Urgent>
+  <BRTC_TalkType_Hediff>건강</BRTC_TalkType_Hediff>
+  <BRTC_TalkType_LevelUp>레벨 업</BRTC_TalkType_LevelUp>
+  <BRTC_TalkType_Chitchat>잡담</BRTC_TalkType_Chitchat>
+  <BRTC_TalkType_Interaction>상호작용</BRTC_TalkType_Interaction>
+  <BRTC_TalkType_Event>사건</BRTC_TalkType_Event>
+  <BRTC_TalkType_QuestOffer>퀘스트</BRTC_TalkType_QuestOffer>
+  <BRTC_TalkType_QuestEnd>퀘스트 종료</BRTC_TalkType_QuestEnd>
+  <BRTC_TalkType_Thought>생각</BRTC_TalkType_Thought>
+  <BRTC_TalkType_User>플레이어</BRTC_TalkType_User>
+  <BRTC_TalkType_Announcement>공지</BRTC_TalkType_Announcement>
+  <BRTC_TalkType_Sleep>잠꼬대</BRTC_TalkType_Sleep>
+  <BRTC_TalkType_Other>기타</BRTC_TalkType_Other>
+
+  <BRTC_PickerTitle>{0}의 초상화</BRTC_PickerTitle>
+  <BRTC_PickerHelp>PNG 또는 JPG 이미지를 다음 폴더에 넣고:\n{0}\n아래에서 고르세요. 정사각형 이미지는 프로필 사진에 잘 맞고, 세로로 긴 이미지(서 있는 캐릭터)는 비주얼 노벨 대화창에서 스탠딩 일러스트로 표시됩니다.</BRTC_PickerHelp>
+  <BRTC_PickerCurrent>현재: {0}</BRTC_PickerCurrent>
+  <BRTC_PickerCurrentDefault>현재: 폰의 기본 초상화</BRTC_PickerCurrentDefault>
+  <BRTC_OpenFolder>초상화 폴더 열기</BRTC_OpenFolder>
+  <BRTC_Refresh>새로고침</BRTC_Refresh>
+  <BRTC_UseDefault>기본 초상화 사용</BRTC_UseDefault>
+  <BRTC_EverySave>모든 세이브에서 이 이름에 사용</BRTC_EverySave>
+  <BRTC_PathHint>...또는 PC에 있는 이미지의 전체 경로를 붙여 넣으세요</BRTC_PathHint>
+  <BRTC_UsePath>이 파일 사용</BRTC_UsePath>
+  <BRTC_NoImages>초상화 폴더에 이미지가 아직 없습니다.\n"초상화 폴더 열기"를 눌러 PNG/JPG 파일을 넣은 뒤 "새로고침"을 누르세요.</BRTC_NoImages>
+  <BRTC_BadImage>{0}에서 이미지를 불러오지 못했습니다</BRTC_BadImage>
+  <BRTC_FolderOpenFailed>폴더를 열지 못했습니다. 경로: {0}</BRTC_FolderOpenFailed>
+
+  <BRTC_SectionWindow>채팅창</BRTC_SectionWindow>
+  <BRTC_ToggleWindow>채팅창 열기 / 닫기</BRTC_ToggleWindow>
+  <BRTC_OpenOnLoad>게임을 시작하거나 불러올 때 채팅창 열기</BRTC_OpenOnLoad>
+  <BRTC_MaxMessages>기록에 남길 대사 수: {0}</BRTC_MaxMessages>
+  <BRTC_FontSize>글자 크기</BRTC_FontSize>
+  <BRTC_BgOpacity>배경 불투명도: {0}</BRTC_BgOpacity>
+  <BRTC_Group>같은 사람의 연속된 대사를 묶어서 표시</BRTC_Group>
+  <BRTC_Timestamps>시간 표시</BRTC_Timestamps>
+  <BRTC_Recipient>대화 상대 표시</BRTC_Recipient>
+  <BRTC_TalkType>대화 종류 표시 (사건, 생각, 잡담...)</BRTC_TalkType>
+  <BRTC_PlayerRight>내 메시지를 오른쪽에 표시</BRTC_PlayerRight>
+  <BRTC_RoundAvatars>동그란 프로필 사진</BRTC_RoundAvatars>
+  <BRTC_AvatarZoom>폰 초상화 확대: {0}</BRTC_AvatarZoom>
+  <BRTC_CropY>커스텀 이미지 자르는 위치: {0}</BRTC_CropY>
+  <BRTC_CropYTip>세로로 긴 커스텀 이미지에서 어느 부분을 정사각형 프로필로 쓸지 정합니다. 0% = 맨 위, 100% = 맨 아래.</BRTC_CropYTip>
+  <BRTC_ResetWindowPos>창 위치 초기화</BRTC_ResetWindowPos>
+  <BRTC_ClearHistory>이 세이브의 대화 기록 지우기 ({0}줄)</BRTC_ClearHistory>
+  <BRTC_ClearConfirm>이 세이브의 대화 기록을 모두 지울까요? 되돌릴 수 없습니다.</BRTC_ClearConfirm>
+
+  <BRTC_SectionVN>비주얼 노벨 대화창</BRTC_SectionVN>
+  <BRTC_VNEnabled>새 대사를 비주얼 노벨 대화창으로 표시</BRTC_VNEnabled>
+  <BRTC_VNMode>표시 시점</BRTC_VNMode>
+  <BRTC_VNMode_Always>항상</BRTC_VNMode_Always>
+  <BRTC_VNMode_WhenChatClosed>채팅창이 닫혀 있을 때만</BRTC_VNMode_WhenChatClosed>
+  <BRTC_VNSpeed>타이핑 속도 (초당 글자 수): {0}</BRTC_VNSpeed>
+  <BRTC_Instant>즉시</BRTC_Instant>
+  <BRTC_VNHold>대사를 화면에 남겨 둘 시간(초): {0}</BRTC_VNHold>
+  <BRTC_VNHoldTip>다 나온 대사가 다음 대사로 넘어가기 전까지(기다리는 대사가 없으면 대화창이 닫히기 전까지) 머무는 시간입니다. 긴 대사는 조금 더 오래 머물고(글자당 +0.025초), 기다리는 대사가 3개 이상이면 빨리 넘어갑니다.</BRTC_VNHoldTip>
+  <BRTC_VNIgnoreClicks>비주얼 노벨 대화창 클릭 무시</BRTC_VNIgnoreClicks>
+  <BRTC_VNIgnoreClicksTip>켜면: 대화창은 보이기만 합니다. 클릭은 그 아래(맵, 버튼)로 그대로 전달되어 실수로 대사가 넘어가지 않고, 마우스를 올려도 대사가 멈추지 않습니다. 대사는 시간이 지나면 저절로 넘어가며, 채팅창에서 넘겨 볼 수 있습니다.</BRTC_VNIgnoreClicksTip>
+  <BRTC_VNWidth>대화창 너비: {0}</BRTC_VNWidth>
+  <BRTC_VNHeight>대화창 높이: {0}</BRTC_VNHeight>
+  <BRTC_VNYOffset>대화창 올리기: {0}</BRTC_VNYOffset>
+  <BRTC_VNOpacity>대화창 불투명도: {0}</BRTC_VNOpacity>
+  <BRTC_VNFont>글자 크기</BRTC_VNFont>
+  <BRTC_VNSprite>커스텀 이미지를 스탠딩 일러스트로 표시</BRTC_VNSprite>
+  <BRTC_VNSpriteTip>켜면: 커스텀 이미지를 자르지 않고 비주얼 노벨 캐릭터처럼 대화창 위에 세워서 그립니다. 끄면: 대화창 안의 정사각형 초상화로 잘라서 씁니다.</BRTC_VNSpriteTip>
+  <BRTC_VNSpriteHeight>스탠딩 일러스트 높이: {0}</BRTC_VNSpriteHeight>
+  <BRTC_VNPreview>미리 보기</BRTC_VNPreview>
+
+  <BRTC_SectionPortraits>초상화</BRTC_SectionPortraits>
+  <BRTC_PortraitsHelp>이미지를 고르지 않으면 폰 자신의 초상화를 씁니다. 채팅창에서 초상화를 우클릭하고 "커스텀 초상화 지정"을 고르세요. 이미지 폴더:\n{0}</BRTC_PortraitsHelp>
+  <BRTC_ReloadImages>이미지 다시 불러오기</BRTC_ReloadImages>
+  <BRTC_PlayerPortrait>내 초상화 (RimTalk 플레이어)</BRTC_PlayerPortrait>
+  <BRTC_None>없음</BRTC_None>
+  <BRTC_GlobalPortraits>모든 세이브에서 쓰는 초상화 (이름 기준):</BRTC_GlobalPortraits>
+  <BRTC_Remove>삭제</BRTC_Remove>
+
+  <!-- 입력창 -->
+  <BRTC_NoOneToTalk>대화할 상대가 없습니다</BRTC_NoOneToTalk>
+  <BRTC_RecipientTip>대화 상대입니다. 클릭해서 다른 사람을 고르세요.</BRTC_RecipientTip>
+  <BRTC_ModeTalk>대화</BRTC_ModeTalk>
+  <BRTC_ModeSay>말 시키기</BRTC_ModeSay>
+  <BRTC_ModeTalkTip>대화: 내가 {0}에게 말하고, {0}이(가) 대답합니다.\n클릭하면 "말 시키기"로 바뀝니다.</BRTC_ModeTalkTip>
+  <BRTC_ModeSayTip>말 시키기: {0}이(가) 주변 사람들에게 이 말을 소리 내어 합니다.\n클릭하면 "대화"로 바뀝니다.</BRTC_ModeSayTip>
+  <BRTC_InputHint>{0}에게 메시지 보내기...</BRTC_InputHint>
+  <BRTC_InputHintSay>{0}이(가) 할 말을 입력하세요</BRTC_InputHintSay>
+  <BRTC_InputAIOff>RimTalk가 꺼져 있어 아무도 대답하지 않습니다</BRTC_InputAIOff>
+  <BRTC_SendTip>보내기 (Enter)</BRTC_SendTip>
+  <BRTC_SendFailed>RimTalk로 메시지를 보내지 못했습니다.</BRTC_SendFailed>
+  <BRTC_Typing>{0}: 입력 중</BRTC_Typing>
+
+  <!-- 떠 있는 버튼 -->
+  <BRTC_LauncherOpen>채팅 열기\n드래그해서 옮기고, 우클릭하면 메뉴가 열립니다.</BRTC_LauncherOpen>
+  <BRTC_LauncherClose>채팅 닫기\n드래그해서 옮기고, 우클릭하면 메뉴가 열립니다.</BRTC_LauncherClose>
+  <BRTC_LauncherHide>이 버튼 숨기기</BRTC_LauncherHide>
+  <BRTC_LauncherHidden>채팅 버튼을 숨겼습니다. 모드 설정에서 다시 켜거나, 하단 바의 "채팅"을 쓰세요.</BRTC_LauncherHidden>
+  <BRTC_ShowLauncher>맵 위에 떠 있는 채팅 버튼 표시</BRTC_ShowLauncher>
+  <BRTC_ShowLauncherTip>채팅창을 열고 닫는 동그란 버튼이 맵 위에 떠 있고, 새 대사 수가 표시됩니다. 원하는 곳으로 드래그하세요.</BRTC_ShowLauncherTip>
+  <BRTC_ShowMainButton>하단 바에 "채팅" 버튼 표시</BRTC_ShowMainButton>
+  <BRTC_ResetLauncherPos>채팅 버튼 위치 초기화</BRTC_ResetLauncherPos>
+
+  <BRTC_ColorBubbles>말풍선을 폰의 색으로 칠하기</BRTC_ColorBubbles>
+  <BRTC_ColorBubblesTip>폰의 색은 선호 색상입니다(이데올로기 DLC가 있어야 생깁니다). 선호 색상이 없는 폰은 이미 쓰이는 색과 최대한 겹치지 않는 색을 이 세이브에서 정해 줍니다.</BRTC_ColorBubblesTip>
+
+  <!-- 초상화 창 -->
+  <BRTC_PortraitsTitle>채팅 초상화</BRTC_PortraitsTitle>
+  <BRTC_PortraitsTip>채팅 초상화: 아직 대화하지 않은 폰도 초상화를 지정할 수 있습니다</BRTC_PortraitsTip>
+  <BRTC_PortraitsIntro>정착지의 모든 사람과, RimTalk로 대화할 수 있거나 대화한 적이 있는 사람이 표시됩니다. "변경"으로 이미지를 고르고, "더 보기"에 다른 기능이 있습니다. 줄을 우클릭해도 같은 메뉴가 열립니다.</BRTC_PortraitsIntro>
+  <BRTC_PortraitDefault>폰의 기본 초상화</BRTC_PortraitDefault>
+  <BRTC_PortraitNone>이미지 없음 (이름 첫 글자)</BRTC_PortraitNone>
+  <BRTC_PortraitEverySave>(모든 세이브)</BRTC_PortraitEverySave>
+  <BRTC_KindPlayer>나 (RimTalk 플레이어)</BRTC_KindPlayer>
+  <BRTC_KindDead>사망</BRTC_KindDead>
+  <BRTC_KindSlave>노예</BRTC_KindSlave>
+  <BRTC_KindPrisoner>죄수</BRTC_KindPrisoner>
+  <BRTC_Change>변경...</BRTC_Change>
+  <BRTC_Default>기본값</BRTC_Default>
+  <BRTC_More>더 보기</BRTC_More>
+
+  <BRTC_WaitPaused>일시정지 중: 게임이 진행되면 {0}이(가) 대답합니다.</BRTC_WaitPaused>
+  <BRTC_WaitSpeed>속도가 너무 빠름: 이 속도에서는 RimTalk가 꺼져서 {0}이(가) 아직 대답하지 못합니다.</BRTC_WaitSpeed>
+  <BRTC_Resume>재개</BRTC_Resume>
+  <BRTC_ResumeOnSend>메시지를 보내면 게임 재개</BRTC_ResumeOnSend>
+  <BRTC_ResumeOnSendTip>RimTalk는 게임이 진행 중일 때만(그리고 "이 속도에서 AI 끄기" 설정보다 느릴 때만) 대답을 씁니다. 켜 두면 메시지를 보낼 때 일시정지를 풀거나 보통 속도로 바꿔서 대답이 오게 합니다.</BRTC_ResumeOnSendTip>
+  <BRTC_ShowInputBar>메시지 입력창 표시 (폰에게 말 걸기)</BRTC_ShowInputBar>
+  <BRTC_ShowInputBarTip>끄면 채팅창에 대화만 보이고, 아래쪽의 메시지 입력창이 사라집니다.</BRTC_ShowInputBarTip>
+  <BRTC_UseExpressive>Rim AI Expressive Portraits 초상화 사용</BRTC_UseExpressive>
+  <BRTC_UseExpressiveTip>그 모드가 폰의 초상화를 만들어 두었으면, 채팅과 비주얼 노벨 대화창에 그 초상화를 지금 표정 그대로 보여 줍니다. 여기서 직접 고른 그림이 있으면 그게 먼저입니다.</BRTC_UseExpressiveTip>
+  <BRTC_UseAiVinci>Rim AiVinci 초상화 사용</BRTC_UseAiVinci>
+  <BRTC_UseAiVinciTip>Rim AiVinci에 폰의 초상화가 있으면, 그 모드가 정보창 위에 보여 주는 초상화(기쁨, 부상 같은 상태별 그림 포함)를 채팅창과 비주얼 노벨 대화창에도 보여 줍니다. 여기서 직접 고른 이미지와 Rim AI Expressive Portraits가 먼저 쓰입니다.</BRTC_UseAiVinciTip>
+  <BRTC_UseBottomLeft>Bottom Left Portrait 그림 사용</BRTC_UseBottomLeft>
+  <BRTC_UseBottomLeftTip>Bottom Left Portrait에 폰(또는 그 세력)의 그림이 있으면, 그 모드가 화면 왼쪽 아래에 보여 주는 그림을 채팅창과 비주얼 노벨 대화창에도 보여 줍니다. 이 모드에서 고른 그림, Rim AI Expressive Portraits, Rim AiVinci가 먼저입니다.</BRTC_UseBottomLeftTip>
+  <BRTC_PortraitFrom>{0}에서 가져옴</BRTC_PortraitFrom>
+
+  <BRTC_SectionGame>채팅에 게임 메시지 표시</BRTC_SectionGame>
+  <BRTC_GameLetters>편지 표시 (습격, 퀘스트, 출산...)</BRTC_GameLetters>
+  <BRTC_GameLettersTip>화면 오른쪽에 뜨는 편지가 내용과 함께 채팅에도 나옵니다. 클릭하면 관련된 곳으로 이동합니다.</BRTC_GameLettersTip>
+  <BRTC_GameNotices>왼쪽 위의 짧은 알림 표시</BRTC_GameNotices>
+  <BRTC_GameNoticesTip>"연구 완료", "누군가 다침" 같은 알림입니다. 클릭에 대한 안내("여기에 지을 수 없음")는 제외됩니다.</BRTC_GameNoticesTip>
+  <BRTC_OpenLetter>편지 열기</BRTC_OpenLetter>
+  <BRTC_JumpThere>그곳으로 이동</BRTC_JumpThere>
+  <BRTC_GameRowJump>클릭: 그곳으로 이동\n우클릭: 더 보기</BRTC_GameRowJump>
+  <BRTC_GameRowOpen>클릭: 편지 열기\n우클릭: 더 보기</BRTC_GameRowOpen>
+  <BRTC_GameRowPlain>우클릭: 복사</BRTC_GameRowPlain>
+  <BRTC_SectionApp>데스크톱 앱</BRTC_SectionApp>
+  <BRTC_AppServer>이 PC의 프로그램 연결 허용</BRTC_AppServer>
+  <BRTC_AppServerTip>이 PC에서만 접속할 수 있는 작은 서버(127.0.0.1)를 켭니다. 데스크톱 앱 Colony Messenger가 게임 밖에서 대화와 게임 메시지를 보여 주고 정착민에게 말을 거는 데 사용합니다. 프로그램은 Config/BetterRimTalkChat/app.json에 있는 키가 필요합니다. 끄면 아무것도 열리지 않습니다.</BRTC_AppServerTip>
+  <BRTC_AppFailed>시작하지 못했습니다: {0}</BRTC_AppFailed>
+  <BRTC_AppConnected>연결됨 (포트 {0}).</BRTC_AppConnected>
+  <BRTC_AppWaiting>켜짐, 프로그램을 기다리는 중 (포트 {0}).</BRTC_AppWaiting>
+  <BRTC_RunInBackground>RimWorld 창이 앞에 없어도 계속 실행</BRTC_RunInBackground>
+  <BRTC_RunInBackgroundTip>게임의 "백그라운드에서 실행" 옵션입니다. 꺼져 있으면 다른 창을 쓰는 동안 게임이 멈춰서 새 소식이 없고 정착민도 대답하지 못합니다.</BRTC_RunInBackgroundTip>
+
+  <BRTC_TabAll>전체</BRTC_TabAll>
+  <BRTC_TabTalk>대화</BRTC_TabTalk>
+  <BRTC_TabGame>게임</BRTC_TabGame>
+  <BRTC_FilterPerson>인물</BRTC_FilterPerson>
+  <BRTC_FilterPersonTip>한 사람의 대화만 보기</BRTC_FilterPersonTip>
+  <BRTC_Paused>일시정지</BRTC_Paused>
+  <BRTC_PauseTip>게임 일시정지</BRTC_PauseTip>
+  <BRTC_ResumeTip>게임 재개</BRTC_ResumeTip>
+  <BRTC_TalkTo>{0}에게 말 걸기</BRTC_TalkTo>
+  <BRTC_AllSettings>모든 설정...</BRTC_AllSettings>
+  <BRTC_SectionToast>채팅창이 닫혀 있을 때 알림 표시</BRTC_SectionToast>
+  <BRTC_ToastDanger>습격, 사망 등 위험</BRTC_ToastDanger>
+  <BRTC_ToastLetters>그 밖의 편지</BRTC_ToastLetters>
+  <BRTC_ToastReplies>나에게 온 대답</BRTC_ToastReplies>
+  <BRTC_ToastTalk>대화</BRTC_ToastTalk>
+  <BRTC_ToastTalkTip>비주얼 노벨 대화창이 이미 대화를 보여 주므로, 그 대화창을 껐을 때만 표시됩니다.</BRTC_ToastTalkTip>
+  <BRTC_ToastNotices>짧은 알림</BRTC_ToastNotices>
+
+  <BRTC_GameAlerts>경보와 경고 표시</BRTC_GameAlerts>
+  <BRTC_GameAlertsTip>화면 오른쪽 가장자리의 목록("침대 부족", "식량 부족" 등)이 채팅 맨 위에도 나오고, 새 경보마다 한 줄씩 추가됩니다. 클릭하면 해당 위치로 이동합니다.</BRTC_GameAlertsTip>
+  <BRTC_AlertCount>경보 {0}</BRTC_AlertCount>
+  <BRTC_AlertsShow>경보 펼치기</BRTC_AlertsShow>
+  <BRTC_AlertsFold>경보 접기</BRTC_AlertsFold>
+  <BRTC_ToastAlerts>식량 부족 같은 경고</BRTC_ToastAlerts>
+  <BRTC_ToastAlertsTip>게임의 긴급 경고입니다. 오락시설 필요 같은 일상적인 경보는 채팅에만 나옵니다.</BRTC_ToastAlertsTip>
+
+  <BRTC_QuickShow>채팅에 표시</BRTC_QuickShow>
+  <BRTC_QuickAlerts>경보와 경고</BRTC_QuickAlerts>
+  <BRTC_QuickLetters>편지</BRTC_QuickLetters>
+  <BRTC_ToastsOn>팝업 알림 켜기</BRTC_ToastsOn>
+  <BRTC_QuickOther>그 밖의 기능</BRTC_QuickOther>
+  <BRTC_QuickLauncher>떠 있는 채팅 버튼</BRTC_QuickLauncher>
+  <BRTC_QuickInput>메시지 입력창</BRTC_QuickInput>
+  <BRTC_QuickApp>데스크톱 앱 연결</BRTC_QuickApp>
+
+  <BRTC_HideHead>게임 원래 표시 숨기기</BRTC_HideHead>
+  <BRTC_HideLetters>화면 오른쪽의 게임 편지 숨기기</BRTC_HideLetters>
+  <BRTC_HideAlerts>화면 오른쪽의 게임 경보 숨기기</BRTC_HideAlerts>
+  <BRTC_HideNotices>화면 왼쪽 위의 게임 알림 숨기기</BRTC_HideNotices>
+  <BRTC_HideLettersTip>화면 오른쪽 가장자리에 편지가 더 이상 나오지 않고, 채팅에서 읽게 됩니다. 소리와 자동 일시정지는 그대로입니다. 대답이 필요한 편지는 대답할 때까지 채팅 맨 위에 표시됩니다. 채팅에서 편지 표시를 끄면 게임의 편지가 다시 나옵니다.</BRTC_HideLettersTip>
+  <BRTC_HideAlertsTip>화면 오른쪽 가장자리에 경보 목록이 더 이상 나오지 않고, 채팅 맨 위에서 보게 됩니다. 소리는 그대로입니다. 채팅에서 경보 표시를 끄면 게임의 목록이 다시 나옵니다.</BRTC_HideAlertsTip>
+  <BRTC_HideNoticesTip>화면 왼쪽 위에 짧은 알림이 더 이상 나오지 않고, 채팅에서 읽게 됩니다. "여기에 지을 수 없음"처럼 클릭에 대한 안내는 계속 나옵니다. 채팅에서 짧은 알림 표시를 끄면 게임의 알림이 다시 나옵니다.</BRTC_HideNoticesTip>
+  <BRTC_LetterWaiting>대답이 필요한 편지입니다. 클릭하면 열립니다.</BRTC_LetterWaiting>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared content (Defs, Languages, Textures) is in the mod's root; each game version's DLL is in its own folder:
+     1.6/Assemblies (.NET Framework 4.7.2, Unity) and 1.7/Assemblies (.NET 10, Waylith). -->
+<loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li>1.6</li>
+  </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+  </v1.7>
+</loadFolders>
